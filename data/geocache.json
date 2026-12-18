@@ -1,0 +1,772 @@
+{
+  "g.h. betzweg|3068az|rotterdam": {
+    "lon": 4.55557,
+    "lat": 51.95143,
+    "postcode": "3068AZ"
+  },
+  "1e middellandstraat|3021be|rotterdam": {
+    "lon": 4.46215,
+    "lat": 51.9187,
+    "postcode": "3021BE"
+  },
+  "proveniersstraat|3033cn|rotterdam": {
+    "lon": 4.47127,
+    "lat": 51.92662,
+    "postcode": "3033CN"
+  },
+  "grotekerkplein|3011gd|rotterdam": {
+    "lon": 4.48601,
+    "lat": 51.92114,
+    "postcode": "3011GD"
+  },
+  "middellandplein|3021bv|rotterdam": {
+    "lon": 4.45823,
+    "lat": 51.91821,
+    "postcode": "3021BV"
+  },
+  "beijerlandselaan 20 b 01|3074ej|rotterdam": {
+    "lon": 4.51089,
+    "lat": 51.89852,
+    "postcode": "3074EJ"
+  },
+  "'s-gravendijkwal 31|3021eb|rotterdam": {
+    "lon": 4.46261,
+    "lat": 51.91774,
+    "postcode": "3021EB"
+  },
+  "vierambachtsstraat|3023at|rotterdam": {
+    "lon": 4.44751,
+    "lat": 51.91638,
+    "postcode": "3023AT"
+  },
+  "franselaan|3028ab|rotterdam": {
+    "lon": 4.42342,
+    "lat": 51.91724,
+    "postcode": "3028AB"
+  },
+  "mauritsstraat|3012ch|rotterdam": {
+    "lon": 4.47448,
+    "lat": 51.91776,
+    "postcode": "3012CH"
+  },
+  "veerlaan|rotterdam": {
+    "lon": 4.48657,
+    "lat": 51.90159,
+    "postcode": null
+  },
+  "mijnsherenlaan|rotterdam": {
+    "lon": 4.49088,
+    "lat": 51.89308,
+    "postcode": null
+  },
+  "willem van hillegaersbergstraat|3051rp|rotterdam": {
+    "lon": 4.48721,
+    "lat": 51.94669,
+    "postcode": "3051RP"
+  },
+  "slotboomstraat|3082gl|rotterdam": {
+    "lon": 4.47154,
+    "lat": 51.89092,
+    "postcode": "3082GL"
+  },
+  "generaal van der heijdenstraat|rotterdam": {
+    "lon": 4.49138,
+    "lat": 51.92779,
+    "postcode": null
+  },
+  "vignolahof|rotterdam": {
+    "lon": 4.55321,
+    "lat": 51.93796,
+    "postcode": null
+  },
+  "schietbaanlaan 39 d|3021lc|rotterdam": {
+    "lon": 4.46037,
+    "lat": 51.91575,
+    "postcode": "3021LC"
+  },
+  "menkemaborgstraat|rotterdam": {
+    "lon": 4.57054,
+    "lat": 51.8964,
+    "postcode": null
+  },
+  "schietbaanstraat 50 c|3014zz|rotterdam": {
+    "lon": 4.46368,
+    "lat": 51.91546,
+    "postcode": "3014ZZ"
+  },
+  "van musschenbroekstraat|rotterdam": {
+    "lon": 4.45655,
+    "lat": 51.94398,
+    "postcode": null
+  },
+  "westzeedijk 108|3016ah|rotterdam": {
+    "lon": 4.47449,
+    "lat": 51.91027,
+    "postcode": "3016AH"
+  },
+  "beukelaarsstraat|rotterdam": {
+    "lon": 4.51438,
+    "lat": 51.89634,
+    "postcode": null
+  },
+  "prof krausstraat|rotterdam": {
+    "lon": 4.379,
+    "lat": 52.00475,
+    "postcode": null
+  },
+  "beijerlandselaan 24 a 03|3074ej|rotterdam": {
+    "lon": 4.51093,
+    "lat": 51.89842,
+    "postcode": "3074EJ"
+  },
+  "bergweg|rotterdam": {
+    "lon": 4.47769,
+    "lat": 51.93683,
+    "postcode": null
+  },
+  "fijnjekade|rotterdam": {
+    "lon": 4.32642,
+    "lat": 52.06826,
+    "postcode": null
+  },
+  "beijerlandselaan 24 a 02|3074ej|rotterdam": {
+    "lon": 4.51093,
+    "lat": 51.89842,
+    "postcode": "3074EJ"
+  },
+  "menno ter braaklaan|rotterdam": {
+    "lon": 4.35349,
+    "lat": 51.99431,
+    "postcode": null
+  },
+  "rijsoordstraat|3081bv|rotterdam": {
+    "lon": 4.49319,
+    "lat": 51.89076,
+    "postcode": "3081BV"
+  },
+  "roo valkstraat|rotterdam": {
+    "lon": 4.47449,
+    "lat": 51.9289,
+    "postcode": null
+  },
+  "glashaven|3011xh|rotterdam": {
+    "lon": 4.48582,
+    "lat": 51.91639,
+    "postcode": "3011XH"
+  },
+  "zebrastraat|rotterdam": {
+    "lon": 4.55316,
+    "lat": 51.91202,
+    "postcode": null
+  },
+  "jan willem frisostraat|3051ej|rotterdam": {
+    "lon": 4.47787,
+    "lat": 51.94363,
+    "postcode": "3051EJ"
+  },
+  "jan sonjestraat|rotterdam": {
+    "lon": 4.46104,
+    "lat": 51.91794,
+    "postcode": null
+  },
+  "hillevliet|rotterdam": {
+    "lon": 4.5057,
+    "lat": 51.89592,
+    "postcode": null
+  },
+  "mathenesserlaan|3023gd|rotterdam": {
+    "lon": 4.45155,
+    "lat": 51.91384,
+    "postcode": "3023GD"
+  },
+  "brabantse turfmarkt 76 b|2611cp|delft": {
+    "lon": 4.36075,
+    "lat": 52.01048,
+    "postcode": "2611CP"
+  },
+  "hooidrift|rotterdam": {
+    "lon": 4.4506,
+    "lat": 51.91408,
+    "postcode": null
+  },
+  "beatrijsstraat|rotterdam": {
+    "lon": 4.45736,
+    "lat": 51.92059,
+    "postcode": null
+  },
+  "kerkstraat 10 c|2611gx|delft": {
+    "lon": 4.36048,
+    "lat": 52.01247,
+    "postcode": "2611GX"
+  },
+  "maashaven nz|rotterdam": {
+    "lon": 4.49105,
+    "lat": 51.90048,
+    "postcode": null
+  },
+  "pierre van hauwelaan 462|2625wl|delft": {
+    "lon": 4.34603,
+    "lat": 51.99586,
+    "postcode": "2625WL"
+  },
+  "biancaland|delft": {
+    "lon": 4.36585,
+    "lat": 52.09585,
+    "postcode": null
+  },
+  "martinus nijhofflaan 676|2624mh|delft": {
+    "lon": 4.35166,
+    "lat": 51.99688,
+    "postcode": "2624MH"
+  },
+  "maashaven nz|delft": {
+    "lon": 4.49105,
+    "lat": 51.90048,
+    "postcode": null
+  },
+  "oostblok|2612pb|delft": {
+    "lon": 4.37052,
+    "lat": 52.01087,
+    "postcode": "2612PB"
+  },
+  "paardebloem|delft": {
+    "lon": 4.7533,
+    "lat": 52.65139,
+    "postcode": null
+  },
+  "mathenesserlaan|delft": {
+    "lon": 4.45675,
+    "lat": 51.91409,
+    "postcode": null
+  },
+  "nieuwlandplein 6|3119ah|schiedam": {
+    "lon": 4.38625,
+    "lat": 51.92131,
+    "postcode": "3119AH"
+  },
+  "ru parestraat|delft": {
+    "lon": 4.24044,
+    "lat": 52.05309,
+    "postcode": null
+  },
+  "julianalaan|3116jw|schiedam": {
+    "lon": 4.37964,
+    "lat": 51.9107,
+    "postcode": "3116JW"
+  },
+  "obrechtstraat|3122ah|schiedam": {
+    "lon": 4.37246,
+    "lat": 51.92753,
+    "postcode": "3122AH"
+  },
+  "schiedamseweg|rotterdam": {
+    "lon": 4.42876,
+    "lat": 51.91311,
+    "postcode": null
+  },
+  "rembrandtlaan 112 b|3117vs|schiedam": {
+    "lon": 4.38561,
+    "lat": 51.9149,
+    "postcode": "3117VS"
+  },
+  "ampèrestraat|3112mc|schiedam": {
+    "lon": 4.41115,
+    "lat": 51.91762,
+    "postcode": "3112MC"
+  },
+  "lange hilleweg|rotterdam": {
+    "lon": 4.50077,
+    "lat": 51.89223,
+    "postcode": null
+  },
+  "nieuwlandplein|3118ae|schiedam": {
+    "lon": 4.38519,
+    "lat": 51.9206,
+    "postcode": "3118AE"
+  },
+  "levie vorstkade|rotterdam": {
+    "lon": 4.49712,
+    "lat": 51.90835,
+    "postcode": null
+  },
+  "goudse rijweg|rotterdam": {
+    "lon": 4.4941,
+    "lat": 51.9286,
+    "postcode": null
+  },
+  "schieweg|rotterdam": {
+    "lon": 4.46536,
+    "lat": 51.9339,
+    "postcode": null
+  },
+  "mathenesserweg|rotterdam": {
+    "lon": 4.43879,
+    "lat": 51.91476,
+    "postcode": null
+  },
+  "dordtsestraatweg|rotterdam": {
+    "lon": 4.50243,
+    "lat": 51.88366,
+    "postcode": null
+  },
+  "wevershoekstraat|rotterdam": {
+    "lon": 4.4909,
+    "lat": 51.88994,
+    "postcode": null
+  },
+  "rochussenstraat|rotterdam": {
+    "lon": 4.46286,
+    "lat": 51.91163,
+    "postcode": null
+  },
+  "henegouwerlaan|rotterdam": {
+    "lon": 4.46318,
+    "lat": 51.92088,
+    "postcode": null
+  },
+  "afrikaanderplein|rotterdam": {
+    "lon": 4.50307,
+    "lat": 51.90037,
+    "postcode": null
+  },
+  "zwart janstraat|rotterdam": {
+    "lon": 4.47772,
+    "lat": 51.93349,
+    "postcode": null
+  },
+  "paul krugerstraat|rotterdam": {
+    "lon": 4.501,
+    "lat": 51.90133,
+    "postcode": null
+  },
+  "steekkant|rotterdam": {
+    "lon": 4.50216,
+    "lat": 51.8448,
+    "postcode": null
+  },
+  "strevelsweg|rotterdam": {
+    "lon": 4.49628,
+    "lat": 51.88909,
+    "postcode": null
+  },
+  "heemraadssingel|rotterdam": {
+    "lon": 4.45574,
+    "lat": 51.9166,
+    "postcode": null
+  },
+  "bagijnhof|rotterdam": {
+    "lon": 4.35288,
+    "lat": 52.01363,
+    "postcode": null
+  },
+  "adriana van roonlaan|delft": {
+    "lon": 4.24681,
+    "lat": 52.02992,
+    "postcode": null
+  },
+  "scheepmakersstraat|delft": {
+    "lon": 4.63808,
+    "lat": 51.87311,
+    "postcode": null
+  },
+  "laan van poot|delft": {
+    "lon": 4.22946,
+    "lat": 51.96582,
+    "postcode": null
+  },
+  "treubstraat|delft": {
+    "lon": 4.36311,
+    "lat": 51.99846,
+    "postcode": null
+  },
+  "groen van prinstererstraat|delft": {
+    "lon": 4.69802,
+    "lat": 51.82918,
+    "postcode": null
+  },
+  "3e westewagenhof|delft": {
+    "lon": 4.48337,
+    "lat": 51.9212,
+    "postcode": null
+  },
+  "aert van neslaan|den haag": {
+    "lon": 4.47214,
+    "lat": 52.18452,
+    "postcode": null
+  },
+  "rijksstraatweg|den haag": {
+    "lon": 4.293,
+    "lat": 52.07207,
+    "postcode": null
+  },
+  "jacob mulderweg|den haag": {
+    "lon": 4.30667,
+    "lat": 52.10814,
+    "postcode": null
+  },
+  "balistraat|den haag": {
+    "lon": 4.30907,
+    "lat": 52.09113,
+    "postcode": null
+  },
+  "watersnipstraat|den haag": {
+    "lon": 4.35594,
+    "lat": 51.9828,
+    "postcode": null
+  },
+  "oranje plantage|den haag": {
+    "lon": 4.36688,
+    "lat": 52.01235,
+    "postcode": null
+  },
+  "buitenwatersloot|den haag": {
+    "lon": 4.3454,
+    "lat": 52.00481,
+    "postcode": null
+  },
+  "rembrandtlaan|den haag": {
+    "lon": 4.293,
+    "lat": 52.07207,
+    "postcode": null
+  },
+  "spoorsingel|den haag": {
+    "lon": 4.293,
+    "lat": 52.07207,
+    "postcode": null
+  },
+  "menno ter braaklaan|den haag": {
+    "lon": 4.35349,
+    "lat": 51.99431,
+    "postcode": null
+  },
+  "eerbeeklaan|den haag": {
+    "lon": 4.28312,
+    "lat": 52.06862,
+    "postcode": null
+  },
+  "electrablauw|den haag": {
+    "lon": 4.49794,
+    "lat": 52.03987,
+    "postcode": null
+  },
+  "achterom|delft": {
+    "lon": 4.36196,
+    "lat": 52.00721,
+    "postcode": null
+  },
+  "zwartewaalstraat|rotterdam": {
+    "lon": 4.48697,
+    "lat": 51.8939,
+    "postcode": null
+  },
+  "delflandplein|2624gd|delft": {
+    "lon": 4.35381,
+    "lat": 51.99663,
+    "postcode": "2624GD"
+  },
+  "jan de oudeweg|2628sk|delft": {
+    "lon": 4.38293,
+    "lat": 52.00592,
+    "postcode": "2628SK"
+  },
+  "nancy zeelenbergsingel|3066ga|rotterdam": {
+    "lon": 4.54284,
+    "lat": 51.93253,
+    "postcode": "3066GA"
+  },
+  "willem van hillegaersbergstraat|3051ra|rotterdam": {
+    "lon": 4.48313,
+    "lat": 51.94297,
+    "postcode": "3051RA"
+  },
+  "nudenoord|3079zm|rotterdam": {
+    "lon": 4.56073,
+    "lat": 51.8795,
+    "postcode": "3079ZM"
+  },
+  "louis pregerkade|3071az|rotterdam": {
+    "lon": 4.49852,
+    "lat": 51.90888,
+    "postcode": "3071AZ"
+  },
+  "beijerlandselaan|3074ej|rotterdam": {
+    "lon": 4.51078,
+    "lat": 51.89881,
+    "postcode": "3074EJ"
+  },
+  "schiedamseweg|3026ad|rotterdam": {
+    "lon": 4.44488,
+    "lat": 51.91025,
+    "postcode": "3026AD"
+  },
+  "schietbaanstraat|3014zz|rotterdam": {
+    "lon": 4.46383,
+    "lat": 51.91552,
+    "postcode": "3014ZZ"
+  },
+  "albertina sisulupad|3072dh|rotterdam": {
+    "lon": 4.50243,
+    "lat": 51.90318,
+    "postcode": "3072DH"
+  },
+  "sternstraat|3083zt|rotterdam": {
+    "lon": 4.4731,
+    "lat": 51.88941,
+    "postcode": "3083ZT"
+  },
+  "sikkelstraat|3075cm|rotterdam": {
+    "lon": 4.49797,
+    "lat": 51.88742,
+    "postcode": "3075CM"
+  },
+  "mijnsherenlaan|3081gn|rotterdam": {
+    "lon": 4.48862,
+    "lat": 51.89133,
+    "postcode": "3081GN"
+  },
+  "claes de vrieselaan|3021jj|rotterdam": {
+    "lon": 4.45974,
+    "lat": 51.91291,
+    "postcode": "3021JJ"
+  },
+  "middellandplein|3021bw|rotterdam": {
+    "lon": 4.45913,
+    "lat": 51.91845,
+    "postcode": "3021BW"
+  },
+  "westzeedijk|3016ah|rotterdam": {
+    "lon": 4.4744,
+    "lat": 51.91005,
+    "postcode": "3016AH"
+  },
+  "1e jerichostraat|3061gh|rotterdam": {
+    "lon": 4.50837,
+    "lat": 51.92909,
+    "postcode": "3061GH"
+  },
+  "ploegstraat|3075nd|rotterdam": {
+    "lon": 4.49779,
+    "lat": 51.88899,
+    "postcode": "3075ND"
+  },
+  "beijerlandselaan|3074ea|rotterdam": {
+    "lon": 4.51022,
+    "lat": 51.89876,
+    "postcode": "3074EA"
+  },
+  "bovenstraat|3077bk|rotterdam": {
+    "lon": 4.54452,
+    "lat": 51.89845,
+    "postcode": "3077BK"
+  },
+  "miltonstraat|3076th|rotterdam": {
+    "lon": 4.5182,
+    "lat": 51.87288,
+    "postcode": "3076TH"
+  },
+  "oudedijk|3061aa|rotterdam": {
+    "lon": 4.50994,
+    "lat": 51.92748,
+    "postcode": "3061AA"
+  },
+  "haringvliet|3011td|rotterdam": {
+    "lon": 4.4977,
+    "lat": 51.92045,
+    "postcode": "3011TD"
+  },
+  "dennekruid|3068sm|rotterdam": {
+    "lon": 4.5573,
+    "lat": 51.95643,
+    "postcode": "3068SM"
+  },
+  "eendrachtsweg|3012lc|rotterdam": {
+    "lon": 4.47539,
+    "lat": 51.91484,
+    "postcode": "3012LC"
+  },
+  "witte de withstraat|3012bt|rotterdam": {
+    "lon": 4.47601,
+    "lat": 51.91521,
+    "postcode": "3012BT"
+  },
+  "jufferstraat|3011xm|rotterdam": {
+    "lon": 4.48691,
+    "lat": 51.91648,
+    "postcode": "3011XM"
+  },
+  "oudedijk|3061ab|rotterdam": {
+    "lon": 4.50957,
+    "lat": 51.92757,
+    "postcode": "3061AB"
+  },
+  "veerlaan|delft": {
+    "lon": 4.77341,
+    "lat": 52.00303,
+    "postcode": null
+  },
+  "generaal van der heijdenstraat|delft": {
+    "lon": 4.66004,
+    "lat": 51.81066,
+    "postcode": null
+  },
+  "van musschenbroekstraat|delft": {
+    "lon": 5.37951,
+    "lat": 52.13671,
+    "postcode": null
+  },
+  "prof krausstraat|delft": {
+    "lon": 4.379,
+    "lat": 52.00475,
+    "postcode": null
+  },
+  "bergweg|delft": {
+    "lon": 4.36311,
+    "lat": 51.99846,
+    "postcode": null
+  },
+  "fijnjekade|delft": {
+    "lon": 4.32642,
+    "lat": 52.06826,
+    "postcode": null
+  },
+  "menno ter braaklaan|delft": {
+    "lon": 4.35349,
+    "lat": 51.99431,
+    "postcode": null
+  },
+  "roo valkstraat|delft": {
+    "lon": 4.47449,
+    "lat": 51.9289,
+    "postcode": null
+  },
+  "jan sonjestraat|delft": {
+    "lon": 4.46104,
+    "lat": 51.91794,
+    "postcode": null
+  },
+  "hooidrift|delft": {
+    "lon": 4.4506,
+    "lat": 51.91408,
+    "postcode": null
+  },
+  "beatrijsstraat|delft": {
+    "lon": 4.45736,
+    "lat": 51.92059,
+    "postcode": null
+  },
+  "schiedamseweg|delft": {
+    "lon": 4.36311,
+    "lat": 51.99846,
+    "postcode": null
+  },
+  "levie vorstkade|delft": {
+    "lon": 4.49712,
+    "lat": 51.90835,
+    "postcode": null
+  },
+  "goudse rijweg|delft": {
+    "lon": 4.4941,
+    "lat": 51.9286,
+    "postcode": null
+  },
+  "schieweg|delft": {
+    "lon": 4.37064,
+    "lat": 51.98583,
+    "postcode": null
+  },
+  "mathenesserweg|delft": {
+    "lon": 4.43879,
+    "lat": 51.91476,
+    "postcode": null
+  },
+  "rochussenstraat|delft": {
+    "lon": 4.34689,
+    "lat": 52.01236,
+    "postcode": null
+  },
+  "henegouwerlaan|delft": {
+    "lon": 4.46318,
+    "lat": 51.92088,
+    "postcode": null
+  },
+  "zwart janstraat|delft": {
+    "lon": 4.47772,
+    "lat": 51.93349,
+    "postcode": null
+  },
+  "heemraadssingel|delft": {
+    "lon": 4.45574,
+    "lat": 51.9166,
+    "postcode": null
+  },
+  "bagijnhof|delft": {
+    "lon": 4.35288,
+    "lat": 52.01363,
+    "postcode": null
+  },
+  "biancaland|den haag": {
+    "lon": 4.36585,
+    "lat": 52.09585,
+    "postcode": null
+  },
+  "ru parestraat|den haag": {
+    "lon": 4.24044,
+    "lat": 52.05309,
+    "postcode": null
+  },
+  "van zeggelenlaan|rotterdam": {
+    "lon": 4.6868,
+    "lat": 52.48863,
+    "postcode": null
+  },
+  "schuttersstraat|rotterdam": {
+    "lon": 4.49205,
+    "lat": 51.93514,
+    "postcode": null
+  },
+  "elisabethstraat|rotterdam": {
+    "lon": 4.51098,
+    "lat": 51.92022,
+    "postcode": null
+  },
+  "zocherstraat|rotterdam": {
+    "lon": 4.54706,
+    "lat": 51.94279,
+    "postcode": null
+  },
+  "westzeedijk|rotterdam": {
+    "lon": 4.46287,
+    "lat": 51.90652,
+    "postcode": null
+  },
+  "hammerstraat|rotterdam": {
+    "lon": 4.48305,
+    "lat": 51.93813,
+    "postcode": null
+  },
+  "achterharingvliet|rotterdam": {
+    "lon": 4.49568,
+    "lat": 51.91929,
+    "postcode": null
+  },
+  "s gravendijkwal|rotterdam": {
+    "lon": 4.46433,
+    "lat": 51.91135,
+    "postcode": null
+  },
+  "windesheimstraat|delft": {
+    "lon": 5.71325,
+    "lat": 51.25201,
+    "postcode": null
+  },
+  "van zeggelenlaan|delft": {
+    "lon": 4.6868,
+    "lat": 52.48863,
+    "postcode": null
+  },
+  "boekweitstraat|3073db|rotterdam": {
+    "lon": 4.49902,
+    "lat": 51.89044,
+    "postcode": "3073DB"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "room-radar",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "build": "node src/build-static.js",
+    "sync": "node src/build-static.js && git add data/ public/listings-feed.json && git commit -m \"sync from local IP\" && git push"
+  },
+  "dependencies": {
+    "crawlee": "^3.18.2",
+    "express": "^5.3.0"
+  }
+}
