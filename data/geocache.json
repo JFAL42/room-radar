@@ -838,5 +838,30 @@
     "lon": 4.48261,
     "lat": 51.89055,
     "postcode": "3083EM"
+  },
+  "saturnusstraat|rotterdam": {
+    "lon": 4.7623,
+    "lat": 52.2522,
+    "postcode": null
+  },
+  "aart van der leeuwlaan|rotterdam": {
+    "lon": 6.54114,
+    "lat": 52.98966,
+    "postcode": null
+  },
+  "goeverneurlaan|rotterdam": {
+    "lon": 4.32075,
+    "lat": 52.05822,
+    "postcode": null
+  },
+  "bergermeerstraat|rotterdam": {
+    "lon": 4.406,
+    "lat": 52.05903,
+    "postcode": null
+  },
+  "zjoekowlaan|rotterdam": {
+    "lon": 4.34673,
+    "lat": 51.98891,
+    "postcode": null
   }
 }
