@@ -3,11 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Room Radar (RR)</title>
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='12' fill='%23161615'/><text x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23ffffff' font-family='monospace' font-weight='700' font-size='28'>RR</text></svg>">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <title>Room Radar · Student Housing Tracker</title>
   <style>
     :root {
       --bg: #f6f6f3;
@@ -17,261 +13,672 @@
       --ink: #161615;
       --muted: #6b6b63;
       --accent: #1d3b2a;
-      --accent-soft: #eaf0ec;
-      --warn: #9a3412;
-      --warn-soft: #fef3eb;
+      --accent-soft: #e8f0eb;
+      --warn: #9e2a2b;
+      --warn-soft: #fbeaea;
     }
+
     * { box-sizing: border-box; margin: 0; padding: 0; }
+
     body {
       background: var(--bg);
       color: var(--ink);
-      font-family: 'Instrument Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       font-size: 14px;
       line-height: 1.45;
       -webkit-font-smoothing: antialiased;
     }
-    .mono { font-family: 'JetBrains Mono', monospace; font-variant-numeric: tabular-nums; }
-    .wrap { max-width: 1120px; margin: 0 auto; padding: 28px 20px 64px; }
 
+    .mono {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+
+    /* Top Header */
     .topbar {
-      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline;
-      padding-bottom: 18px; border-bottom: 1px solid var(--border); gap: 12px;
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: rgba(246, 246, 243, 0.92);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+      padding: 12px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
     }
-    .brand { display: flex; align-items: baseline; gap: 12px; }
-    .brand h1 { font-size: 18px; font-weight: 600; letter-spacing: -0.02em; }
-    .status { font-size: 12px; color: var(--muted); }
-    .actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
 
-    button, .btn {
-      font-family: inherit; font-size: 12.5px; font-weight: 500;
-      padding: 6px 12px; border-radius: 5px; cursor: pointer;
-      border: 1px solid var(--border-strong); background: var(--surface); color: var(--ink);
-      text-decoration: none; transition: border-color 0.12s, background 0.12s;
+    .brand {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+      flex-wrap: wrap;
     }
-    button:hover, .btn:hover { border-color: var(--ink); }
-    .btn-primary { background: var(--ink); color: #fff; border-color: var(--ink); }
-    .btn-primary:hover { background: #333; }
 
+    .brand h1 {
+      font-size: 17px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+    }
+
+    .status-pill {
+      font-size: 12px;
+      color: var(--muted);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 2px 9px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .status-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #2e7d32;
+      display: inline-block;
+    }
+
+    .actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    button {
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 500;
+      color: var(--ink);
+      background: var(--surface);
+      border: 1px solid var(--border-strong);
+      border-radius: 6px;
+      padding: 6px 11px;
+      cursor: pointer;
+      transition: background 0.15s, border-color 0.15s, opacity 0.15s;
+    }
+
+    button:hover:not(:disabled) {
+      background: #efefea;
+    }
+
+    button:disabled {
+      opacity: 0.55;
+      cursor: not-allowed;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #ffffff;
+      border-color: var(--accent);
+      font-weight: 600;
+    }
+
+    .btn-primary:hover:not(:disabled) {
+      background: #152c1f;
+      border-color: #152c1f;
+    }
+
+    .btn-ghost {
+      background: transparent;
+      border-color: transparent;
+      color: var(--muted);
+    }
+
+    .btn-ghost:hover:not(:disabled) {
+      background: rgba(0, 0, 0, 0.05);
+      color: var(--ink);
+    }
+
+    /* Main Layout */
     .layout {
-      display: grid; grid-template-columns: 292px 1fr; gap: 28px; margin-top: 22px;
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 20px;
+      display: grid;
+      grid-template-columns: 290px 1fr;
+      gap: 22px;
+      align-items: start;
     }
-    @media (max-width: 820px) { .layout { grid-template-columns: 1fr; } }
 
-    .panel {
-      background: var(--surface); border: 1px solid var(--border);
-      border-radius: 6px; padding: 18px; height: fit-content;
+    @media (max-width: 860px) {
+      .layout {
+        grid-template-columns: 1fr;
+        padding: 14px;
+      }
     }
-    .panel-title {
-      font-size: 11px; font-weight: 600; text-transform: uppercase;
-      letter-spacing: 0.06em; color: var(--muted); margin-bottom: 14px;
-      display: flex; justify-content: space-between; align-items: center;
+
+    /* Sidebar Filters */
+    .sidebar {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px;
     }
-    .field { margin-bottom: 13px; }
+
+    .sidebar-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 14px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .sidebar-head h2 {
+      font-size: 13.5px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+    }
+
+    .field {
+      margin-bottom: 14px;
+    }
+
     .field label {
-      display: flex; justify-content: space-between; font-size: 12.5px;
-      font-weight: 500; margin-bottom: 5px; color: var(--ink);
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--ink);
+      margin-bottom: 5px;
     }
-    select, input[type="number"] {
-      width: 100%; padding: 7px 9px; border: 1px solid var(--border-strong);
-      border-radius: 4px; background: #fff; font-family: inherit; font-size: 13px; color: var(--ink);
-    }
-    .num-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-    .checks { border-top: 1px solid var(--border); padding-top: 12px; margin-top: 4px; display: grid; gap: 8px; }
-    .check-row { display: flex; align-items: center; gap: 8px; font-size: 12.5px; color: var(--ink); cursor: pointer; }
-    .check-row input { accent-color: var(--ink); }
-    .type-pills { display: flex; gap: 6px; }
-    .type-pill {
-      flex: 1; text-align: center; padding: 5px 0; border: 1px solid var(--border-strong);
-      border-radius: 4px; font-size: 12px; cursor: pointer; user-select: none; color: var(--muted);
-    }
-    .type-pill.active { background: var(--ink); color: #fff; border-color: var(--ink); font-weight: 500; }
 
-    .source-pills { display: flex; flex-wrap: wrap; gap: 5px; }
-    .source-pill {
-      padding: 4px 8px; border: 1px solid var(--border-strong); border-radius: 4px;
-      font-size: 11.5px; cursor: pointer; user-select: none; color: var(--muted);
+    .field select,
+    .field input[type="text"] {
+      width: 100%;
+      padding: 7px 9px;
+      border: 1px solid var(--border-strong);
+      border-radius: 5px;
+      background: #ffffff;
+      font-family: inherit;
+      font-size: 13px;
+      color: var(--ink);
     }
-    .source-pill.active { background: var(--ink); color: #fff; border-color: var(--ink); font-weight: 500; }
 
-    .list-header {
-      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
-      margin-bottom: 12px; gap: 10px;
+    .field input[type="range"] {
+      width: 100%;
+      accent-color: var(--accent);
+      cursor: pointer;
     }
-    .list-count { font-size: 14px; font-weight: 600; }
-    .list-count span { font-weight: 400; color: var(--muted); font-size: 12.5px; margin-left: 6px; }
-    .sort-bar { display: flex; align-items: center; gap: 8px; font-size: 12px; color: var(--muted); }
-    .sort-bar select { width: auto; padding: 5px 8px; font-size: 12px; }
 
-    .table-box {
-      background: var(--surface); border: 1px solid var(--border); border-radius: 6px; overflow: hidden;
+    .check-group {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
     }
-    .room-row {
-      display: grid; grid-template-columns: 122px 1fr 150px; gap: 16px;
-      align-items: center; padding: 14px 18px; border-bottom: 1px solid var(--border);
+
+    .check-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12.5px;
+      font-weight: 400;
+      color: var(--ink);
+      cursor: pointer;
+      user-select: none;
     }
-    .room-row:last-child { border-bottom: none; }
-    .room-row:hover { background: #fafaf8; }
-    .room-row.dismissed { opacity: 0.45; }
-    @media (max-width: 640px) { .room-row { grid-template-columns: 1fr; gap: 10px; } }
 
-    .price-main { font-size: 15px; font-weight: 500; color: var(--ink); }
-    .price-sub { font-size: 11px; color: var(--muted); margin-top: 2px; }
-    .drop-tag { color: var(--accent); font-size: 11px; font-weight: 500; }
-
-    .room-title { font-weight: 500; font-size: 14px; color: var(--ink); display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
-    .dot-new {
-      font-size: 10px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em;
-      padding: 1px 5px; border-radius: 3px; background: var(--accent-soft); color: var(--accent);
+    .check-row input[type="checkbox"] {
+      accent-color: var(--accent);
+      width: 14px;
+      height: 14px;
+      cursor: pointer;
     }
-    .tag-pill {
-      font-size: 10.5px; font-weight: 500; padding: 1px 6px; border-radius: 3px;
-      border: 1px solid var(--border-strong); color: var(--muted); background: #fafaf8;
+
+    .pill-checks {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
     }
-    .tag-good { background: var(--accent-soft); color: var(--accent); border-color: transparent; }
-    .tag-temp { background: var(--warn-soft); color: var(--warn); border-color: transparent; }
 
-    .room-meta { font-size: 12px; color: var(--muted); margin-top: 4px; display: flex; flex-wrap: wrap; gap: 8px; }
-    .warn-text { color: var(--warn); }
+    .pill-check {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 4px 9px;
+      border: 1px solid var(--border-strong);
+      border-radius: 5px;
+      font-size: 12px;
+      cursor: pointer;
+      user-select: none;
+      background: var(--bg);
+    }
 
-    .row-actions { display: flex; justify-content: flex-end; gap: 6px; }
-    .btn-ghost { border-color: transparent; color: var(--muted); padding: 6px 8px; }
-    .btn-ghost:hover { border-color: var(--border-strong); color: var(--ink); }
-    .empty { padding: 44px 20px; text-align: center; color: var(--muted); font-size: 13px; }
+    .pill-check input {
+      accent-color: var(--accent);
+    }
+
+    .divider {
+      height: 1px;
+      background: var(--border);
+      margin: 14px 0;
+    }
+
+    /* Feed Area */
+    .feed-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .feed-count {
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .feed-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .feed-controls input[type="search"],
+    .feed-controls select {
+      padding: 6px 10px;
+      border: 1px solid var(--border-strong);
+      border-radius: 6px;
+      background: var(--surface);
+      font-family: inherit;
+      font-size: 12.5px;
+      color: var(--ink);
+    }
+
+    .cards {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 15px 17px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+      transition: border-color 0.15s;
+    }
+
+    .card:hover {
+      border-color: var(--border-strong);
+    }
+
+    .card-main {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .card-top {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-bottom: 4px;
+    }
+
+    .price {
+      font-size: 16.5px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .price-note {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 600;
+      padding: 2px 7px;
+      border-radius: 4px;
+      background: var(--bg);
+      color: var(--muted);
+      border: 1px solid var(--border);
+    }
+
+    .badge-deal {
+      background: var(--accent-soft);
+      color: var(--accent);
+      border-color: #c8dcd0;
+    }
+
+    .badge-new {
+      background: #eef4ff;
+      color: #1a56db;
+      border-color: #cdddf9;
+    }
+
+    .badge-drop {
+      background: #e6f4ea;
+      color: #137333;
+      border-color: #b7dfc2;
+    }
+
+    .card-title {
+      font-size: 15px;
+      font-weight: 600;
+      margin: 4px 0;
+    }
+
+    .card-title a {
+      color: var(--ink);
+      text-decoration: none;
+    }
+
+    .card-title a:hover {
+      color: var(--accent);
+      text-decoration: underline;
+    }
+
+    .card-meta {
+      font-size: 12.5px;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+    }
+
+    .card-side {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .open-link {
+      display: inline-block;
+      text-decoration: none;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 5px 10px;
+      border-radius: 5px;
+    }
+
+    .open-link:hover {
+      background: #d8e6dd;
+    }
+
+    .empty {
+      padding: 44px 20px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+    }
+
+    /* Email Alerts Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(22, 22, 21, 0.45);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 50;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      width: 100%;
+      max-width: 400px;
+      padding: 20px;
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.14);
+    }
+
+    .modal-card h2 {
+      font-size: 16px;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    .modal-sub {
+      font-size: 12.5px;
+      color: var(--muted);
+      margin-bottom: 13px;
+      line-height: 1.45;
+    }
+
+    .modal-card input[type="email"] {
+      width: 100%;
+      padding: 8px 10px;
+      border: 1px solid var(--border-strong);
+      border-radius: 5px;
+      background: #fff;
+      font-family: inherit;
+      font-size: 13.5px;
+      color: var(--ink);
+    }
+
+    .filter-summary-box {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 9px 11px;
+      font-size: 12px;
+      color: var(--ink);
+      margin-bottom: 13px;
+    }
+
+    .modal-actions {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-top: 14px;
+    }
+
+    .modal-msg {
+      font-size: 12px;
+      margin-top: 10px;
+      min-height: 17px;
+    }
   </style>
 </head>
 <body>
-  <div class="wrap">
-    <header class="topbar">
-      <div class="brand">
-        <h1>Room Radar (RR)</h1>
-        <span id="statusLine" class="status mono">Checking feed...</span>
+  <header class="topbar">
+    <div class="brand">
+      <h1>Room Radar</h1>
+      <span class="status-pill">
+        <span class="status-dot"></span>
+        <span id="syncStatusText">Loading listings...</span>
+      </span>
+    </div>
+    <div class="actions">
+      <button onclick="openEmailModal()" id="emailModalBtn" class="btn-primary">Notify Me via Email</button>
+      <button onclick="copyShareLink()" id="shareBtn" title="Copy a URL with your exact filter settings">Copy Filter Link</button>
+      <button onclick="enableBrowserAlerts()" id="notifyBtn">Desktop Alerts</button>
+      <button onclick="triggerScrape()" id="scrapeBtn">Check Now</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <aside class="sidebar">
+      <div class="sidebar-head">
+        <h2>Your Filters</h2>
+        <button class="btn-ghost" onclick="resetFilters()" style="font-size:11.5px;padding:2px 6px;">Reset</button>
       </div>
-      <div class="actions">
-        <button onclick="copyShareLink()" id="shareBtn" title="Copy a URL with your exact filter settings">Copy My Filter Link</button>
-        <button onclick="enableBrowserAlerts()" id="notifyBtn">Desktop Alerts</button>
-        <button onclick="triggerScrape()" id="scrapeBtn" class="btn-primary">Check Now</button>
+
+      <div class="field">
+        <label for="hubSelect">Anchor Location</label>
+        <select id="hubSelect" onchange="updatePref('hub', this.value)"></select>
       </div>
-    </header>
 
-    <div class="layout">
-      <aside class="panel">
-        <div class="panel-title">
-          <span>Your Filters (Saved Locally)</span>
-          <button onclick="resetFilters()" class="btn-ghost" style="padding:2px 6px;font-size:11px;">Reset</button>
+      <div class="field">
+        <label for="radiusRange">
+          <span>Max Distance</span>
+          <span class="mono" id="radiusVal">8 km</span>
+        </label>
+        <input id="radiusRange" type="range" min="1" max="25" step="0.5" oninput="updatePref('maxRadiusKm', Number(this.value))" />
+      </div>
+
+      <div class="field">
+        <label for="priceRange">
+          <span>Max Budget (Monthly)</span>
+          <span class="mono" id="priceVal">€750</span>
+        </label>
+        <input id="priceRange" type="range" min="350" max="1600" step="25" oninput="updatePref('maxPrice', Number(this.value))" />
+      </div>
+
+      <div class="field">
+        <label for="sizeRange">
+          <span>Min Surface Area</span>
+          <span class="mono" id="sizeVal">11 m²</span>
+        </label>
+        <input id="sizeRange" type="range" min="6" max="50" step="1" oninput="updatePref('minSizeM2', Number(this.value))" />
+      </div>
+
+      <div class="field">
+        <label>Property Type</label>
+        <div class="pill-checks" id="typeChecks">
+          <label class="pill-check"><input type="checkbox" value="room" onchange="toggleArrayPref('roomTypes', 'room', this.checked)" /> Room</label>
+          <label class="pill-check"><input type="checkbox" value="studio" onchange="toggleArrayPref('roomTypes', 'studio', this.checked)" /> Studio</label>
+          <label class="pill-check"><input type="checkbox" value="apartment" onchange="toggleArrayPref('roomTypes', 'apartment', this.checked)" /> Apt</label>
         </div>
+      </div>
 
-        <div class="field">
-          <label for="fHub">Anchor Location</label>
-          <select id="fHub" onchange="saveAndRender()"></select>
-        </div>
+      <div class="field">
+        <label for="contractSelect">Contract Type</label>
+        <select id="contractSelect" onchange="updatePref('contractMode', this.value)">
+          <option value="all">All contracts</option>
+          <option value="no_temp">Exclude short-stay / temporary</option>
+          <option value="long_term_only">Long-term or campus only</option>
+          <option value="indefinite_only">Indefinite only</option>
+        </select>
+      </div>
 
-        <div class="num-row">
-          <div class="field">
-            <label for="fRadius">Radius (km)</label>
-            <input id="fRadius" class="mono" type="number" min="1" max="30" step="0.5" onchange="saveAndRender()" oninput="saveAndRender()" />
-          </div>
-          <div class="field">
-            <label for="fSize">Min m²</label>
-            <input id="fSize" class="mono" type="number" min="5" max="80" step="1" onchange="saveAndRender()" oninput="saveAndRender()" />
-          </div>
-        </div>
+      <div class="field">
+        <label for="furnishingSelect">Furnishing</label>
+        <select id="furnishingSelect" onchange="updatePref('furnishingMode', this.value)">
+          <option value="all">Any furnishing</option>
+          <option value="furnished">Furnished only</option>
+          <option value="furnished_or_upholstered">Furnished or upholstered</option>
+          <option value="no_shell">Exclude bare shell (kaal)</option>
+        </select>
+      </div>
 
-        <div class="field">
-          <label for="fPrice"><span>Max Monthly Rent (€)</span></label>
-          <input id="fPrice" class="mono" type="number" min="300" max="2500" step="25" onchange="saveAndRender()" oninput="saveAndRender()" />
-        </div>
+      <div class="divider"></div>
 
-        <div class="field">
-          <label>Property Type</label>
-          <div class="type-pills" id="typePills">
-            <div class="type-pill" data-type="room" onclick="toggleType('room')">Room</div>
-            <div class="type-pill" data-type="studio" onclick="toggleType('studio')">Studio</div>
-            <div class="type-pill" data-type="apartment" onclick="toggleType('apartment')">Apt</div>
-          </div>
-        </div>
-
-        <div class="field">
-          <label for="fContract">Contract Length</label>
-          <select id="fContract" onchange="saveAndRender()">
-            <option value="all">All contracts</option>
-            <option value="no_temp">Hide temporary / sublets</option>
-            <option value="long_term_only">Confirmed indefinite / campus only</option>
-            <option value="indefinite_only">Strictly indefinite (no campus)</option>
-          </select>
-        </div>
-
-        <div class="field">
-          <label for="fFurnishing">Furnishing</label>
-          <select id="fFurnishing" onchange="saveAndRender()">
-            <option value="all">Any furnishing</option>
-            <option value="furnished">Furnished only (Gemeubileerd)</option>
-            <option value="furnished_or_upholstered">Furnished or Upholstered</option>
-            <option value="no_shell">Hide bare shell (Kaal)</option>
-          </select>
-        </div>
-
-        <div class="field">
-          <label>Portals</label>
-          <div class="source-pills" id="sourcePills">
-            <div class="source-pill" data-source="Stadswonen" onclick="toggleSource('Stadswonen')">Stadswonen</div>
-            <div class="source-pill" data-source="Pararius" onclick="toggleSource('Pararius')">Pararius</div>
-            <div class="source-pill" data-source="RoomPlaza" onclick="toggleSource('RoomPlaza')">RoomPlaza</div>
-            <div class="source-pill" data-source="Kamernet" onclick="toggleSource('Kamernet')">Kamernet</div>
-            <div class="source-pill" data-source="Huurwoningen.nl" onclick="toggleSource('Huurwoningen.nl')">Huurwoningen</div>
-          </div>
-        </div>
-
-        <div class="checks">
-          <label class="check-row" title="Adds €125/mo estimate to base (excl.) rents before comparing against your max budget">
-            <input id="fNormalizeExcl" type="checkbox" onchange="saveAndRender()" />
-            <span>Add +€125 estimate to <em>excl.</em> rents</span>
+      <div class="field">
+        <label>Smart Rules</label>
+        <div class="check-group">
+          <label class="check-row">
+            <input type="checkbox" id="normalizeExclChk" onchange="updatePref('normalizeExcl', this.checked)" />
+            <span>Add +€125 est. to excl. prices</span>
           </label>
           <label class="check-row">
-            <input id="fBrp" type="checkbox" onchange="saveAndRender()" />
+            <input type="checkbox" id="requireBrpChk" onchange="updatePref('requireBrp', this.checked)" />
             <span>Require municipal registration (BRP)</span>
           </label>
           <label class="check-row">
-            <input id="fNoFemaleOnly" type="checkbox" onchange="saveAndRender()" />
+            <input type="checkbox" id="freePortalsChk" onchange="updatePref('freePortalsOnly', this.checked)" />
+            <span>Free-to-reply portals only</span>
+          </label>
+          <label class="check-row">
+            <input type="checkbox" id="excludeFemaleChk" onchange="updatePref('excludeFemaleOnly', this.checked)" />
             <span>Hide female-only rooms</span>
           </label>
-          <label class="check-row" title="Hides Kamernet & Huurwoningen.nl where replying requires a paid subscription">
-            <input id="fFreePortalsOnly" type="checkbox" onchange="saveAndRender()" />
-            <span>Free-to-reply sites only</span>
-          </label>
-          <label class="check-row" style="color:var(--muted)">
-            <input id="fShowHidden" type="checkbox" onchange="renderFeed()" />
-            <span>Show archived / hidden listings</span>
-          </label>
         </div>
-      </aside>
+      </div>
 
-      <main>
-        <div class="list-header">
-          <div class="list-count" id="feedHeading">0 matches</div>
-          <div class="sort-bar">
-            <span>Sort</span>
-            <select id="fSort" onchange="saveAndRender()">
-              <option value="newest">Newest spotted</option>
-              <option value="smart_match">Smart match (price + distance)</option>
-              <option value="price_asc">Lowest est. price</option>
-              <option value="value_sqm">Best value (lowest €/m²)</option>
-              <option value="distance_asc">Closest to anchor</option>
-              <option value="sqm_desc">Largest surface (m²)</option>
-              <option value="contract_best">Long-term / indefinite first</option>
-              <option value="free_portals_first">Free-to-reply sites first</option>
-            </select>
-          </div>
+      <div class="divider"></div>
+
+      <div class="field" style="margin-bottom:4px;">
+        <label>Portals</label>
+        <div class="check-group" id="sourceChecks"></div>
+      </div>
+
+      <div id="hiddenWrap" style="display:none;margin-top:12px;">
+        <button class="btn-ghost" onclick="clearHidden()" id="unhideBtn" style="width:100%;font-size:12px;border:1px dashed var(--border-strong);"></button>
+      </div>
+    </aside>
+
+    <section>
+      <div class="feed-bar">
+        <div class="feed-count" id="matchCount">0 matching rooms</div>
+        <div class="feed-controls">
+          <input type="search" id="searchInput" placeholder="Search street, city, source..." oninput="renderListings()" />
+          <select id="sortSelect" onchange="updatePref('sortBy', this.value)">
+            <option value="deal">Sort: Best Deal First</option>
+            <option value="newest">Sort: Newest Spotted</option>
+            <option value="price_asc">Sort: Lowest Price</option>
+            <option value="distance_asc">Sort: Closest Distance</option>
+          </select>
         </div>
+      </div>
 
-        <div class="table-box" id="feedList"></div>
-      </main>
+      <div class="cards" id="listingsContainer">
+        <div class="empty">Loading latest housing feed...</div>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal-backdrop" id="emailModal" onclick="if(event.target===this)closeEmailModal()">
+    <div class="modal-card">
+      <div style="display:flex;justify-content:space-between;align-items:baseline;">
+        <h2>Notify Me via Email</h2>
+        <button class="btn-ghost" onclick="closeEmailModal()" style="padding:2px 6px;">✕</button>
+      </div>
+      <p class="modal-sub">We'll save your current sidebar filters and email you only when top matching deals or price drops go live.</p>
+
+      <div class="filter-summary-box mono" id="modalFilterSummary"></div>
+
+      <div class="field">
+        <label for="subEmail">Your Email Address</label>
+        <input id="subEmail" type="email" placeholder="name@gmail.com" onkeydown="if(event.key==='Enter')submitEmailAlert('subscribe')" />
+      </div>
+
+      <div class="modal-actions">
+        <button class="btn-ghost" onclick="submitEmailAlert('unsubscribe')" style="color:var(--warn);font-size:12px;">Stop alerts</button>
+        <button class="btn-primary" onclick="submitEmailAlert('subscribe')" id="subSaveBtn">Save Filters &amp; Notify Me</button>
+      </div>
+      <div class="modal-msg" id="emailModalMsg"></div>
     </div>
   </div>
 
   <script>
-    const STORAGE_KEY = "room_radar_prefs_v2";
+    const el = (id) => document.getElementById(id);
+
     const ALL_SOURCES = ["Stadswonen", "Pararius", "RoomPlaza", "Kamernet", "Huurwoningen.nl"];
     const FREE_REPLY_SOURCES = new Set(["Stadswonen", "Pararius", "RoomPlaza"]);
+    const STORAGE_KEY = "room_radar_prefs_v1";
+    const SEEN_IDS_KEY = "room_radar_seen_ids_v1";
+
+    const DEFAULT_HUBS = {
+      rotterdam_centraal: { label: "Rotterdam Centraal", lat: 51.9244, lon: 4.4692 },
+      eur_woudestein: { label: "EUR Woudestein", lat: 51.9176, lon: 4.5257 },
+      zuidplein: { label: "Rotterdam Zuidplein", lat: 51.8869, lon: 4.4894 },
+      tu_delft: { label: "TU Delft Campus", lat: 51.9988, lon: 4.3736 }
+    };
 
     const DEFAULT_PREFS = {
       hub: "rotterdam_centraal",
@@ -286,52 +693,49 @@
       normalizeExcl: true,
       requireBrp: true,
       excludeFemaleOnly: false,
-      sortBy: "newest",
+      sortBy: "deal",
       hiddenIds: []
     };
 
-    const el = (id) => document.getElementById(id);
-    let hubs = {};
+    let hubs = { ...DEFAULT_HUBS };
     let allListings = [];
     let prefs = loadPrefs();
-    let seenForAlerts = new Set();
-    let alertsOn = false;
+    let desktopAlertsEnabled = false;
 
     function loadPrefs() {
+      let saved = {};
       try {
-        if (location.hash.startsWith("#prefs=")) {
-          const decoded = JSON.parse(atob(location.hash.slice(7)));
-          history.replaceState(null, "", location.pathname);
-          return {
-            ...DEFAULT_PREFS,
-            ...decoded,
-            sources: Array.isArray(decoded.sources) && decoded.sources.length ? decoded.sources : [...ALL_SOURCES],
-            hiddenIds: []
-          };
-        }
-        const raw = localStorage.getItem(STORAGE_KEY);
-        if (!raw) return { ...DEFAULT_PREFS };
-        const parsed = JSON.parse(raw);
-        return {
-          ...DEFAULT_PREFS,
-          ...parsed,
-          sources: Array.isArray(parsed.sources) && parsed.sources.length ? parsed.sources : [...ALL_SOURCES]
-        };
-      } catch {
-        return { ...DEFAULT_PREFS };
+        saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
+      } catch {}
+
+      if (window.location.hash.includes("#prefs=")) {
+        try {
+          const b64 = window.location.hash.split("#prefs=")[1].trim();
+          const fromUrl = JSON.parse(atob(b64));
+          saved = { ...saved, ...fromUrl };
+        } catch {}
       }
+      return {
+        ...DEFAULT_PREFS,
+        ...saved,
+        hiddenIds: Array.isArray(saved.hiddenIds) ? saved.hiddenIds : []
+      };
     }
 
-    function persistPrefs() {
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(prefs));
+    function savePrefs() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(prefs));
+      } catch {}
     }
 
     function haversineKm(lat1, lon1, lat2, lon2) {
       if (lat1 == null || lon1 == null || lat2 == null || lon2 == null) return null;
-      const toRad = d => (d * Math.PI) / 180;
-      const dLat = toRad(lat2 - lat1), dLon = toRad(lon2 - lon1);
-      const a = Math.sin(dLat / 2) ** 2 +
-                Math.cos(toRad(lat1)) * Math.cos(toRad(lat2)) * Math.sin(dLon / 2) ** 2;
+      const toRad = (d) => (d * Math.PI) / 180;
+      const dLat = toRad(lat2 - lat1);
+      const dLon = toRad(lon2 - lon1);
+      const a =
+        Math.sin(dLat / 2) ** 2 +
+        Math.cos(toRad(lat1)) * Math.cos(toRad(lat2)) * Math.sin(dLon / 2) ** 2;
       return Number((6371 * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a))).toFixed(1));
     }
 
@@ -353,310 +757,432 @@
       return "unknown";
     }
 
-    // Ignore shared-house floor area typos on single rooms (>55 m²) for value/size rankings
-    function credibleSqm(item) {
-      if (!item.sizeM2 || item.sizeM2 <= 0) return null;
-      if (item.type === "room" && item.sizeM2 > 55) return null;
-      return item.sizeM2;
-    }
+    function computeDealScore(item, effectivePrice, distanceKm) {
+      let score = 0;
+      const budgetRatio = effectivePrice / Math.max(prefs.maxPrice, 300);
+      score += Math.round((1 - budgetRatio) * 55);
 
-    async function init() {
-      populateControls();
-      await fetchPool(true);
-      populateControls();
-      renderFeed(true);
-      setInterval(() => fetchPool(false), 25000);
-    }
-
-    async function fetchPool(firstLoad = false) {
-      try {
-        const isStaticHost = location.hostname.endsWith("github.io");
-        const res = await fetch(
-          isStaticHost ? `./listings-feed.json?t=${Date.now()}` : "/api/listings"
-        );
-        if (!res.ok) throw new Error(`HTTP ${res.status} — restart 'npm start' in CMD`);
-        const data = await res.json();
-        hubs = data.hubs || {};
-        allListings = data.listings || [];
-
-        const hubSel = el("fHub");
-        if (!hubSel.options.length && Object.keys(hubs).length) {
-          hubSel.innerHTML = Object.entries(hubs)
-            .map(([k, v]) => `<option value="${k}">${v.label}</option>`)
-            .join("");
-          hubSel.value = hubs[prefs.hub] ? prefs.hub : Object.keys(hubs)[0];
-        }
-
-        const st = data.status || {};
-        const t = st.lastRunAt
-          ? new Date(st.lastRunAt).toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" })
-          : "--:--";
-        el("statusLine").textContent = `${allListings.length} indexed · updated ${t}`;
-
-        if (!firstLoad) renderFeed(false);
-      } catch (err) {
-        el("statusLine").textContent = `Feed error: ${err.message}`;
-        el("feedList").innerHTML = `<div class="empty">Could not load listings feed (${err.message}).</div>`;
+      if (item.sizeM2 && item.sizeM2 > 0) {
+        const eurPerM2 = effectivePrice / item.sizeM2;
+        if (eurPerM2 <= 26) score += 25;
+        else if (eurPerM2 <= 34) score += 12;
       }
-    }
 
-    function populateControls() {
-      if (Object.keys(hubs).length) {
-        el("fHub").value = hubs[prefs.hub] ? prefs.hub : Object.keys(hubs)[0];
+      if (distanceKm !== null) {
+        score += Math.max(0, Math.round((prefs.maxRadiusKm - distanceKm) * 2.5));
       }
-      el("fRadius").value = prefs.maxRadiusKm;
-      el("fPrice").value = prefs.maxPrice;
-      el("fSize").value = prefs.minSizeM2;
-      el("fContract").value = prefs.contractMode || "all";
-      el("fFurnishing").value = prefs.furnishingMode || "all";
-      el("fFreePortalsOnly").checked = !!prefs.freePortalsOnly;
-      el("fNormalizeExcl").checked = !!prefs.normalizeExcl;
-      el("fBrp").checked = !!prefs.requireBrp;
-      el("fNoFemaleOnly").checked = !!prefs.excludeFemaleOnly;
-      el("fSort").value = prefs.sortBy || "newest";
-      renderTypePills();
-      renderSourcePills();
+
+      if (FREE_REPLY_SOURCES.has(item.source)) score += 10;
+      if (item.previousPrice && item.priceEur <= item.previousPrice - 15) score += 20;
+
+      const isGreatDeal =
+        budgetRatio <= 0.85 ||
+        (item.sizeM2 && effectivePrice / item.sizeM2 <= 26) ||
+        (item.previousPrice && item.previousPrice - item.priceEur >= 25);
+
+      return { score, isGreatDeal };
     }
 
-    function renderTypePills() {
-      document.querySelectorAll(".type-pill").forEach(pill => {
-        pill.classList.toggle("active", prefs.roomTypes.includes(pill.dataset.type));
-      });
-    }
+    function populateSidebarControls() {
+      const hubSel = el("hubSelect");
+      if (!hubs[prefs.hub]) prefs.hub = Object.keys(hubs)[0] || "rotterdam_centraal";
+      hubSel.innerHTML = Object.entries(hubs)
+        .map(([key, h]) => `<option value="${key}" ${key === prefs.hub ? "selected" : ""}>${h.label}</option>`)
+        .join("");
 
-    function renderSourcePills() {
-      document.querySelectorAll(".source-pill").forEach(pill => {
-        pill.classList.toggle("active", prefs.sources.includes(pill.dataset.source));
-      });
-    }
+      el("radiusRange").value = prefs.maxRadiusKm;
+      el("radiusVal").textContent = `${prefs.maxRadiusKm} km`;
 
-    function toggleType(type) {
-      if (prefs.roomTypes.includes(type)) {
-        if (prefs.roomTypes.length > 1) prefs.roomTypes = prefs.roomTypes.filter(t => t !== type);
-      } else {
-        prefs.roomTypes.push(type);
-      }
-      renderTypePills();
-      saveAndRender();
-    }
+      el("priceRange").value = prefs.maxPrice;
+      el("priceVal").textContent = `€${prefs.maxPrice}`;
 
-    function toggleSource(source) {
-      if (prefs.sources.includes(source)) {
-        if (prefs.sources.length > 1) prefs.sources = prefs.sources.filter(s => s !== source);
-      } else {
-        prefs.sources.push(source);
-      }
-      renderSourcePills();
-      saveAndRender();
-    }
+      el("sizeRange").value = prefs.minSizeM2;
+      el("sizeVal").textContent = `${prefs.minSizeM2} m²`;
 
-    function saveAndRender() {
-      if (el("fHub").value) prefs.hub = el("fHub").value;
-      prefs.maxRadiusKm = Number(el("fRadius").value) || 8;
-      prefs.maxPrice = Number(el("fPrice").value) || 750;
-      prefs.minSizeM2 = Number(el("fSize").value) || 10;
-      prefs.contractMode = el("fContract").value;
-      prefs.furnishingMode = el("fFurnishing").value;
-      prefs.freePortalsOnly = el("fFreePortalsOnly").checked;
-      prefs.normalizeExcl = el("fNormalizeExcl").checked;
-      prefs.requireBrp = el("fBrp").checked;
-      prefs.excludeFemaleOnly = el("fNoFemaleOnly").checked;
-      prefs.sortBy = el("fSort").value;
-      persistPrefs();
-      renderFeed(false);
-    }
-
-    function contractRank(c) {
-      if (c === "indefinite") return 0;
-      if (c === "campus") return 1;
-      if (c === "unknown") return 2;
-      return 3; // temporary
-    }
-
-    function renderContractBadge(c) {
-      if (c === "indefinite") return `<span class="tag-pill tag-good">Indefinite</span>`;
-      if (c === "campus") return `<span class="tag-pill tag-good">Campus</span>`;
-      if (c === "temporary") return `<span class="tag-pill tag-temp">Temp / Sublet</span>`;
-      return "";
-    }
-
-    function renderFurnishingBadge(f) {
-      if (f === "furnished") return `<span class="tag-pill">Furnished</span>`;
-      if (f === "upholstered") return `<span class="tag-pill">Upholstered</span>`;
-      if (f === "shell") return `<span class="tag-pill">Shell (Kaal)</span>`;
-      return "";
-    }
-
-    function renderFeed(initial = false) {
-      const hub = hubs[prefs.hub] || Object.values(hubs)[0];
-      const hiddenSet = new Set(prefs.hiddenIds || []);
-      const showHidden = el("fShowHidden").checked;
-
-      let rows = allListings.map(item => {
-        const distanceKm = hub ? haversineKm(hub.lat, hub.lon, item.lat, item.lon) : null;
-        const effectivePrice = (!item.inclusive && prefs.normalizeExcl) ? item.priceEur + 125 : item.priceEur;
-        const ageMinutes = item.firstSeenAt ? (Date.now() - new Date(item.firstSeenAt).getTime()) / 60000 : 999;
-        const contract = resolveContract(item);
-        const furnishing = resolveFurnishing(item);
-        const validSqm = credibleSqm(item);
-        const eurPerSqm = validSqm ? Math.round(effectivePrice / validSqm) : null;
-        return {
-          ...item,
-          distanceKm,
-          effectivePrice,
-          contract,
-          furnishing,
-          validSqm,
-          eurPerSqm,
-          isNew: ageMinutes <= 60,
-          isHidden: hiddenSet.has(item.id)
-        };
-      }).filter(item => {
-        if (!showHidden && item.isHidden) return false;
-        if (item.effectivePrice > prefs.maxPrice) return false;
-        if (item.sizeM2 && item.sizeM2 < prefs.minSizeM2) return false;
-        if (item.distanceKm !== null && item.distanceKm > prefs.maxRadiusKm) return false;
-        if (prefs.roomTypes.length && !prefs.roomTypes.includes(item.type)) return false;
-        if (prefs.sources.length && !prefs.sources.includes(item.source)) return false;
-        if (prefs.freePortalsOnly && !FREE_REPLY_SOURCES.has(item.source)) return false;
-        if (prefs.requireBrp && item.allowsBrp === false) return false;
-        if (prefs.excludeFemaleOnly && item.femaleOnly === true) return false;
-
-        // Contract filter
-        if (prefs.contractMode === "no_temp" && item.contract === "temporary") return false;
-        if (prefs.contractMode === "long_term_only" && item.contract !== "indefinite" && item.contract !== "campus") return false;
-        if (prefs.contractMode === "indefinite_only" && item.contract !== "indefinite") return false;
-
-        // Furnishing filter
-        if (prefs.furnishingMode === "furnished" && item.furnishing !== "furnished") return false;
-        if (prefs.furnishingMode === "furnished_or_upholstered" && item.furnishing !== "furnished" && item.furnishing !== "upholstered") return false;
-        if (prefs.furnishingMode === "no_shell" && item.furnishing === "shell") return false;
-
-        return true;
+      document.querySelectorAll("#typeChecks input[type='checkbox']").forEach((chk) => {
+        chk.checked = prefs.roomTypes.includes(chk.value);
       });
 
-      rows.sort((a, b) => {
-        if (prefs.sortBy === "price_asc") return a.effectivePrice - b.effectivePrice;
-        if (prefs.sortBy === "distance_asc") return (a.distanceKm ?? 999) - (b.distanceKm ?? 999);
-        if (prefs.sortBy === "sqm_desc") return (b.validSqm ?? 0) - (a.validSqm ?? 0);
-        if (prefs.sortBy === "value_sqm") return (a.eurPerSqm ?? 9999) - (b.eurPerSqm ?? 9999);
-        if (prefs.sortBy === "smart_match") {
-          const scoreA = a.effectivePrice + (a.distanceKm ?? 6) * 35;
-          const scoreB = b.effectivePrice + (b.distanceKm ?? 6) * 35;
-          return scoreA - scoreB;
-        }
-        if (prefs.sortBy === "contract_best") {
-          const diff = contractRank(a.contract) - contractRank(b.contract);
-          return diff !== 0 ? diff : a.effectivePrice - b.effectivePrice;
-        }
-        if (prefs.sortBy === "free_portals_first") {
-          const freeA = FREE_REPLY_SOURCES.has(a.source) ? 0 : 1;
-          const freeB = FREE_REPLY_SOURCES.has(b.source) ? 0 : 1;
-          return freeA !== freeB ? freeA - freeB : new Date(b.firstSeenAt) - new Date(a.firstSeenAt);
-        }
-        return new Date(b.firstSeenAt) - new Date(a.firstSeenAt);
-      });
+      el("contractSelect").value = prefs.contractMode || "all";
+      el("furnishingSelect").value = prefs.furnishingMode || "all";
+      el("normalizeExclChk").checked = Boolean(prefs.normalizeExcl);
+      el("requireBrpChk").checked = Boolean(prefs.requireBrp);
+      el("freePortalsChk").checked = Boolean(prefs.freePortalsOnly);
+      el("excludeFemaleChk").checked = Boolean(prefs.excludeFemaleOnly);
+      el("sortSelect").value = prefs.sortBy || "deal";
 
-      el("feedHeading").innerHTML =
-        `${rows.length} matching ${rows.length === 1 ? 'listing' : 'listings'} <span>within ${prefs.maxRadiusKm} km of ${hub ? hub.label : 'anchor'}</span>`;
+      el("sourceChecks").innerHTML = ALL_SOURCES.map((src) => {
+        const checked = prefs.sources.includes(src) ? "checked" : "";
+        const freeTag = FREE_REPLY_SOURCES.has(src)
+          ? `<span style="font-size:11px;color:var(--accent);margin-left:auto;">free reply</span>`
+          : "";
+        return `
+          <label class="check-row">
+            <input type="checkbox" ${checked} onchange="toggleArrayPref('sources', '${src}', this.checked)" />
+            <span>${src}</span>
+            ${freeTag}
+          </label>`;
+      }).join("");
 
-      for (const r of rows) {
-        if (!initial && !seenForAlerts.has(r.id) && alertsOn) {
-          new Notification(`€${r.priceEur} · ${r.city}`, { body: `${r.title} (${r.distanceKm ?? '?'} km)` });
-        }
-        seenForAlerts.add(r.id);
-      }
-
-      const box = el("feedList");
-      if (!rows.length) {
-        box.innerHTML = `<div class="empty">No rooms match your current thresholds. Try relaxing contract/furnishing filters, raising max rent, or widening the radius.</div>`;
-        return;
-      }
-
-      box.innerHTML = rows.map(item => `
-        <div class="room-row ${item.isHidden ? 'dismissed' : ''}">
-          <div>
-            <div class="price-main mono">€${item.priceEur}<span style="font-size:12px;color:var(--muted)">/mo</span></div>
-            <div class="price-sub mono">
-              ${item.inclusive ? 'incl. G/W/E' : (prefs.normalizeExcl ? `excl. (~€${item.effectivePrice})` : 'excl. G/W/E')}
-            </div>
-            ${item.eurPerSqm ? `<div class="price-sub mono">~€${item.eurPerSqm}/m²</div>` : ''}
-            ${item.previousPrice ? `<div class="drop-tag mono">↓ from €${item.previousPrice}</div>` : ''}
-          </div>
-
-          <div>
-            <div class="room-title">
-              <span>${item.title}</span>
-              ${item.isNew ? `<span class="dot-new">New</span>` : ''}
-              ${renderContractBadge(item.contract)}
-              ${renderFurnishingBadge(item.furnishing)}
-            </div>
-            <div class="room-meta mono">
-              <span>${item.city} ${item.postcode || ''}</span>
-              <span>·</span>
-              <span>${item.sizeM2 ? item.sizeM2 + ' m²' : '— m²'}</span>
-              <span>·</span>
-              <span>${item.type}</span>
-              ${item.distanceKm !== null ? `<span>· ${item.distanceKm} km</span>` : ''}
-              <span>· ${item.source}</span>
-              ${!item.allowsBrp ? `<span class="warn-text">· No BRP</span>` : ''}
-              ${item.femaleOnly ? `<span>· Female-only</span>` : ''}
-            </div>
-          </div>
-
-          <div class="row-actions">
-            <button class="btn-ghost" onclick="toggleArchive('${item.id}')">
-              ${item.isHidden ? 'Restore' : 'Archive'}
-            </button>
-            <a class="btn" href="${item.url}" target="_blank" rel="noopener">View ↗</a>
-          </div>
-        </div>
-      `).join("");
+      updateHiddenButton();
     }
 
-    function toggleArchive(id) {
-      const idx = prefs.hiddenIds.indexOf(id);
-      if (idx >= 0) prefs.hiddenIds.splice(idx, 1);
-      else prefs.hiddenIds.push(id);
-      persistPrefs();
-      renderFeed(true);
+    function updateHiddenButton() {
+      const count = prefs.hiddenIds.length;
+      el("hiddenWrap").style.display = count > 0 ? "block" : "none";
+      el("unhideBtn").textContent = `Restore ${count} hidden ${count === 1 ? "listing" : "listings"}`;
+    }
+
+    function updatePref(key, value) {
+      prefs[key] = value;
+      if (key === "maxRadiusKm") el("radiusVal").textContent = `${value} km`;
+      if (key === "maxPrice") el("priceVal").textContent = `€${value}`;
+      if (key === "minSizeM2") el("sizeVal").textContent = `${value} m²`;
+      savePrefs();
+      renderListings();
+    }
+
+    function toggleArrayPref(key, item, enabled) {
+      const set = new Set(prefs[key] || []);
+      if (enabled) set.add(item);
+      else set.delete(item);
+      prefs[key] = [...set];
+      savePrefs();
+      renderListings();
+    }
+
+    function hideListing(id) {
+      if (!prefs.hiddenIds.includes(id)) {
+        prefs.hiddenIds.push(id);
+        savePrefs();
+        updateHiddenButton();
+        renderListings();
+      }
+    }
+
+    function clearHidden() {
+      prefs.hiddenIds = [];
+      savePrefs();
+      updateHiddenButton();
+      renderListings();
     }
 
     function resetFilters() {
-      prefs = { ...DEFAULT_PREFS, sources: [...ALL_SOURCES], hiddenIds: prefs.hiddenIds };
-      persistPrefs();
-      populateControls();
-      renderFeed(true);
+      prefs = { ...DEFAULT_PREFS, hiddenIds: [] };
+      window.history.replaceState(null, "", window.location.pathname);
+      savePrefs();
+      populateSidebarControls();
+      renderListings();
+    }
+
+    function formatRelativeTime(iso) {
+      if (!iso) return "";
+      const diffMin = Math.max(0, Math.round((Date.now() - new Date(iso).getTime()) / 60000));
+      if (diffMin < 2) return "just now";
+      if (diffMin < 60) return `${diffMin}m ago`;
+      const hrs = Math.round(diffMin / 60);
+      if (hrs < 24) return `${hrs}h ago`;
+      return `${Math.round(hrs / 24)}d ago`;
+    }
+
+    function escapeHtml(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function renderListings() {
+      const hub = hubs[prefs.hub] || Object.values(hubs)[0];
+      const hubLabel = hub ? hub.label : "anchor";
+      const query = (el("searchInput").value || "").trim().toLowerCase();
+      const hiddenSet = new Set(prefs.hiddenIds);
+
+      const filtered = [];
+
+      for (const item of allListings) {
+        if (hiddenSet.has(item.id)) continue;
+
+        const distanceKm = hub ? haversineKm(hub.lat, hub.lon, item.lat, item.lon) : null;
+        const effectivePrice = !item.inclusive && prefs.normalizeExcl ? item.priceEur + 125 : item.priceEur;
+        const contract = resolveContract(item);
+        const furnishing = resolveFurnishing(item);
+
+        if (effectivePrice > prefs.maxPrice) continue;
+        if (item.sizeM2 && item.sizeM2 < prefs.minSizeM2) continue;
+        if (distanceKm !== null && distanceKm > prefs.maxRadiusKm) continue;
+        if (prefs.roomTypes.length && !prefs.roomTypes.includes(item.type)) continue;
+        if (prefs.sources.length && !prefs.sources.includes(item.source)) continue;
+        if (prefs.freePortalsOnly && !FREE_REPLY_SOURCES.has(item.source)) continue;
+        if (prefs.requireBrp && item.allowsBrp === false) continue;
+        if (prefs.excludeFemaleOnly && item.femaleOnly === true) continue;
+
+        if (prefs.contractMode === "no_temp" && contract === "temporary") continue;
+        if (prefs.contractMode === "long_term_only" && contract !== "indefinite" && contract !== "campus") continue;
+        if (prefs.contractMode === "indefinite_only" && contract !== "indefinite") continue;
+
+        if (prefs.furnishingMode === "furnished" && furnishing !== "furnished") continue;
+        if (prefs.furnishingMode === "furnished_or_upholstered" && furnishing !== "furnished" && furnishing !== "upholstered") continue;
+        if (prefs.furnishingMode === "no_shell" && furnishing === "shell") continue;
+
+        if (query) {
+          const hay = `${item.title} ${item.city} ${item.postcode || ""} ${item.source}`.toLowerCase();
+          if (!hay.includes(query)) continue;
+        }
+
+        const { score, isGreatDeal } = computeDealScore(item, effectivePrice, distanceKm);
+        filtered.push({ ...item, distanceKm, effectivePrice, contract, furnishing, dealScore: score, isGreatDeal });
+      }
+
+      if (prefs.sortBy === "price_asc") {
+        filtered.sort((a, b) => a.effectivePrice - b.effectivePrice);
+      } else if (prefs.sortBy === "distance_asc") {
+        filtered.sort((a, b) => (a.distanceKm ?? 999) - (b.distanceKm ?? 999));
+      } else if (prefs.sortBy === "newest") {
+        filtered.sort((a, b) => new Date(b.firstSeenAt || 0) - new Date(a.firstSeenAt || 0));
+      } else {
+        filtered.sort((a, b) => b.dealScore - a.dealScore || a.effectivePrice - b.effectivePrice);
+      }
+
+      el("matchCount").textContent = `${filtered.length} matching ${filtered.length === 1 ? "room" : "rooms"} near ${hubLabel}`;
+
+      const container = el("listingsContainer");
+      if (!filtered.length) {
+        container.innerHTML = `<div class="empty">No rooms match your current filters. Try widening the max budget or distance slider.</div>`;
+        return;
+      }
+
+      const now = Date.now();
+      container.innerHTML = filtered
+        .map((m) => {
+          const priceNote = m.inclusive ? "incl. utilities" : `excl. · ~€${m.effectivePrice} all-in`;
+          const perM2 = m.sizeM2 ? `€${Math.round(m.effectivePrice / m.sizeM2)}/m²` : null;
+          const isNew = m.firstSeenAt && now - new Date(m.firstSeenAt).getTime() < 6 * 3600 * 1000;
+          const hasDrop = m.previousPrice && m.priceEur <= m.previousPrice - 15;
+
+          const badges = [];
+          if (isNew) badges.push(`<span class="badge badge-new">New</span>`);
+          if (hasDrop) badges.push(`<span class="badge badge-drop">↓ Dropped from €${m.previousPrice}</span>`);
+          else if (m.isGreatDeal) badges.push(`<span class="badge badge-deal">★ Strong deal</span>`);
+          badges.push(`<span class="badge">${escapeHtml(m.source)}</span>`);
+
+          const meta = [
+            `${escapeHtml(m.city)}${m.postcode ? " " + escapeHtml(m.postcode) : ""}`,
+            m.sizeM2 ? `${m.sizeM2} m²` : null,
+            perM2,
+            escapeHtml(m.type),
+            m.distanceKm !== null ? `${m.distanceKm} km from ${escapeHtml(hubLabel)}` : null,
+            m.contract !== "unknown" ? m.contract : null,
+            m.furnishing !== "unknown" ? m.furnishing : null,
+            m.firstSeenAt ? `spotted ${formatRelativeTime(m.firstSeenAt)}` : null
+          ]
+            .filter(Boolean)
+            .join(" · ");
+
+          return `
+            <article class="card">
+              <div class="card-main">
+                <div class="card-top">
+                  <span class="price">€${m.priceEur}/mo</span>
+                  <span class="price-note">(${priceNote})</span>
+                  ${badges.join("")}
+                </div>
+                <div class="card-title">
+                  <a href="${escapeHtml(m.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(m.title)} ↗</a>
+                </div>
+                <div class="card-meta">${meta}</div>
+              </div>
+              <div class="card-side">
+                <a class="open-link" href="${escapeHtml(m.url)}" target="_blank" rel="noopener noreferrer">View ↗</a>
+                <button class="btn-ghost" onclick="hideListing('${escapeHtml(m.id)}')" title="Hide this listing" style="font-size:11.5px;padding:2px 6px;">Hide</button>
+              </div>
+            </article>`;
+        })
+        .join("");
+    }
+
+    async function fetchFeed({ bustCache = false } = {}) {
+      const qs = bustCache ? `?t=${Date.now()}` : "";
+      let data = null;
+
+      if (location.hostname === "localhost" || location.hostname === "127.0.0.1") {
+        try {
+          const apiRes = await fetch(`/api/listings${qs}`);
+          if (apiRes.ok) data = await apiRes.json();
+        } catch {}
+      }
+
+      if (!data) {
+        const res = await fetch(`./listings-feed.json${qs}`);
+        if (!res.ok) throw new Error(`Feed HTTP ${res.status}`);
+        data = await res.json();
+      }
+
+      if (data.hubs && Object.keys(data.hubs).length) {
+        hubs = data.hubs;
+      }
+      allListings = Array.isArray(data.listings) ? data.listings : [];
+
+      const lastSync =
+        (data.status && (data.status.lastRunAt || data.status.updatedAt)) ||
+        allListings.reduce((max, x) => (!max || (x.lastSeenAt && x.lastSeenAt > max) ? x.lastSeenAt : max), null);
+
+      el("syncStatusText").textContent = lastSync
+        ? `${allListings.length} active · synced ${formatRelativeTime(lastSync)}`
+        : `${allListings.length} active listings`;
+
+      notifyNewDesktopMatches();
+      populateSidebarControls();
+      renderListings();
     }
 
     async function copyShareLink() {
-      const { hiddenIds, ...cleanPrefs } = prefs;
-      const url = `${location.origin}${location.pathname}#prefs=${btoa(JSON.stringify(cleanPrefs))}`;
-      await navigator.clipboard.writeText(url);
-      const btn = el("shareBtn");
-      btn.textContent = "Copied URL";
-      setTimeout(() => (btn.textContent = "Copy My Filter Link"), 1800);
+      const link = buildCurrentFilterLink();
+      window.history.replaceState(null, "", `#prefs=${link.split("#prefs=")[1]}`);
+      try {
+        await navigator.clipboard.writeText(link);
+        const btn = el("shareBtn");
+        const prev = btn.textContent;
+        btn.textContent = "Copied Link!";
+        setTimeout(() => (btn.textContent = prev), 1800);
+      } catch {
+        prompt("Copy your filter link:", link);
+      }
+    }
+
+    async function enableBrowserAlerts() {
+      if (!("Notification" in window)) {
+        alert("Desktop notifications are not supported in this browser.");
+        return;
+      }
+      const perm = await Notification.requestPermission();
+      if (perm === "granted") {
+        desktopAlertsEnabled = true;
+        el("notifyBtn").textContent = "Desktop Alerts On ✓";
+        const currentIds = allListings.map((x) => x.id);
+        localStorage.setItem(SEEN_IDS_KEY, JSON.stringify(currentIds));
+      }
+    }
+
+    function notifyNewDesktopMatches() {
+      if (!desktopAlertsEnabled || Notification.permission !== "granted") return;
+      let seen = new Set();
+      try {
+        seen = new Set(JSON.parse(localStorage.getItem(SEEN_IDS_KEY) || "[]"));
+      } catch {}
+
+      const fresh = allListings.filter((x) => !seen.has(x.id));
+      if (fresh.length > 0 && seen.size > 0) {
+        new Notification(`Room Radar: ${fresh.length} new room(s) spotted`, {
+          body: `${fresh[0].title} — €${fresh[0].priceEur}/mo`
+        });
+      }
+      localStorage.setItem(SEEN_IDS_KEY, JSON.stringify(allListings.map((x) => x.id)));
     }
 
     async function triggerScrape() {
       const btn = el("scrapeBtn");
-      btn.textContent = "Checking...";
       btn.disabled = true;
-      if (!location.hostname.endsWith("github.io")) {
-        await fetch("/api/scrape-now", { method: "POST" });
+      btn.textContent = "Checking...";
+      try {
+        if (location.hostname === "localhost" || location.hostname === "127.0.0.1") {
+          await fetch("/api/scrape", { method: "POST" }).catch(() => {});
+        }
+        await fetchFeed({ bustCache: true });
+      } catch (err) {
+        console.error(err);
+      } finally {
+        btn.disabled = false;
+        btn.textContent = "Check Now";
       }
-      await fetchPool(false);
-      btn.textContent = "Check Now";
-      btn.disabled = false;
     }
 
-    async function enableBrowserAlerts() {
-      if (!("Notification" in window)) return;
-      const perm = await Notification.requestPermission();
-      if (perm === "granted") {
-        alertsOn = true;
-        el("notifyBtn").textContent = "Alerts On";
+    // --- Self-Service Email Alerts Modal ---
+    const SUBSCRIBE_WEBHOOK_URL = "https://script.google.com/macros/s/AKfycbzae7HAsPssf7rrnceGmClUy3tilqRcYD2nBLnlmklQrHMOmlEPQKbzf0WGS1z3yApe/exec";
+    const SUB_EMAIL_KEY = "room_radar_alert_email_v1";
+
+    function buildCurrentFilterLink() {
+      const { hiddenIds, ...cleanPrefs } = prefs;
+      return `https://jfal42.github.io/room-radar/#prefs=${btoa(JSON.stringify(cleanPrefs))}`;
+    }
+
+    function currentFilterSummaryText() {
+      const hubLabel = hubs[prefs.hub] ? hubs[prefs.hub].label : prefs.hub;
+      return `${hubLabel} · ≤${prefs.maxRadiusKm} km · max €${prefs.maxPrice}/mo · ≥${prefs.minSizeM2} m² · ${prefs.roomTypes.join(" + ")}`;
+    }
+
+    function openEmailModal() {
+      el("modalFilterSummary").textContent = currentFilterSummaryText();
+      const savedEmail = localStorage.getItem(SUB_EMAIL_KEY) || "";
+      if (savedEmail) el("subEmail").value = savedEmail;
+      el("emailModalMsg").textContent = "";
+      el("emailModal").classList.add("open");
+    }
+
+    function closeEmailModal() {
+      el("emailModal").classList.remove("open");
+    }
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") closeEmailModal();
+    });
+
+    async function submitEmailAlert(action) {
+      const email = el("subEmail").value.trim();
+      const msgEl = el("emailModalMsg");
+
+      if (!email || !email.includes("@")) {
+        msgEl.style.color = "var(--warn)";
+        msgEl.textContent = "Enter a valid email address first.";
+        return;
       }
+
+      const saveBtn = el("subSaveBtn");
+      saveBtn.disabled = true;
+      msgEl.style.color = "var(--muted)";
+      msgEl.textContent = action === "subscribe" ? "Saving your filters..." : "Unsubscribing...";
+
+      try {
+        const res = await fetch(SUBSCRIBE_WEBHOOK_URL, {
+          method: "POST",
+          headers: { "Content-Type": "text/plain;charset=utf-8" },
+          body: JSON.stringify({
+            action,
+            email,
+            summary: currentFilterSummaryText(),
+            filterLink: buildCurrentFilterLink()
+          })
+        });
+        const data = await res.json();
+        if (!data.ok) throw new Error(data.error || "Could not save.");
+
+        if (action === "subscribe") {
+          localStorage.setItem(SUB_EMAIL_KEY, email);
+          msgEl.style.color = "var(--accent)";
+          msgEl.textContent = "Active! Sent a confirmation to your email (check Spam once if new).";
+        } else {
+          localStorage.removeItem(SUB_EMAIL_KEY);
+          msgEl.style.color = "var(--muted)";
+          msgEl.textContent = "Alerts stopped for " + email + ".";
+        }
+      } catch (err) {
+        msgEl.style.color = "var(--warn)";
+        msgEl.textContent = "Error: " + err.message;
+      } finally {
+        saveBtn.disabled = false;
+      }
+    }
+
+    async function init() {
+      populateSidebarControls();
+      try {
+        await fetchFeed();
+      } catch (err) {
+        el("syncStatusText").textContent = "Feed unavailable";
+        el("listingsContainer").innerHTML = `<div class="empty">Could not load listings-feed.json yet. Wait for the first GitHub Actions sync to complete.</div>`;
+      }
+      setInterval(() => fetchFeed({ bustCache: true }).catch(() => {}), 5 * 60 * 1000);
     }
 
     init();
