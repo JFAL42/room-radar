@@ -103,9 +103,9 @@ async function sendViaAppsScript({ webhookUrl, token, to, subject, html }) {
   });
 
   const reply = (await res.text().catch(() => "")).trim();
-  if (!res.ok || reply === "Unauthorized") {
-    throw new Error(`Apps Script response (${res.status}): ${reply || "Request failed"}`);
-  }
+  if (!res.ok || reply !== "OK") {
+  throw new Error(`Apps Script (${res.status}): ${reply.slice(0, 180) || "Empty response"}`);
+}
 }
 
 export async function sendAlertEmails(newOrDroppedListings, { forceTest = false } = {}) {
