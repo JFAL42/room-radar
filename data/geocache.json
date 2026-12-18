@@ -768,5 +768,55 @@
     "lon": 4.49902,
     "lat": 51.89044,
     "postcode": "3073DB"
+  },
+  "saturnusstraat|rotterdam": {
+    "lon": 4.7623,
+    "lat": 52.2522,
+    "postcode": null
+  },
+  "aart van der leeuwlaan|rotterdam": {
+    "lon": 6.54114,
+    "lat": 52.98966,
+    "postcode": null
+  },
+  "goeverneurlaan|rotterdam": {
+    "lon": 4.32075,
+    "lat": 52.05822,
+    "postcode": null
+  },
+  "bergermeerstraat|rotterdam": {
+    "lon": 4.406,
+    "lat": 52.05903,
+    "postcode": null
+  },
+  "kadijkselaan|rotterdam": {
+    "lon": 4.78333,
+    "lat": 51.94017,
+    "postcode": null
+  },
+  "zjoekowlaan|rotterdam": {
+    "lon": 4.34673,
+    "lat": 51.98891,
+    "postcode": null
+  },
+  "ermelostraat|delft": {
+    "lon": 4.2847,
+    "lat": 52.06304,
+    "postcode": null
+  },
+  "papengracht|den haag": {
+    "lon": 4.48612,
+    "lat": 52.15911,
+    "postcode": null
+  },
+  "slinge|rotterdam": {
+    "lon": 4.4864,
+    "lat": 51.87349,
+    "postcode": null
+  },
+  "buitenwatersloot|delft": {
+    "lon": 4.3454,
+    "lat": 52.00481,
+    "postcode": null
   }
 }
