@@ -1,5 +1,6 @@
 import { CheerioCrawler, Configuration } from "crawlee";
 import { resolveDutchLocation } from "../geocoder.js";
+import { parseCardMeta } from "../cardMeta.js";
 
 const TARGET_URLS = [
   { city: "Rotterdam", url: "https://www.pararius.nl/huurwoningen/rotterdam/0-1500/sorteer-datum-aflopend" },
@@ -67,6 +68,7 @@ export const parariusProvider = {
               type,
               allowsBrp: !/geen inschrijving|no registration/i.test(lower),
               femaleOnly: /alleen vrouwen|female only|ladies only/i.test(lower),
+              ...parseCardMeta(lower, "Pararius"),
               url: href.startsWith("http") ? href : `https://www.pararius.nl${href}`
             });
           });

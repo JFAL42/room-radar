@@ -1,5 +1,6 @@
 import { PlaywrightCrawler, Configuration } from "crawlee";
 import { resolveDutchLocation } from "../geocoder.js";
+import { parseCardMeta } from "../cardMeta.js";
 
 export const stadswonenProvider = {
   name: "Stadswonen Rotterdam",
@@ -61,6 +62,7 @@ export const stadswonenProvider = {
               type,
               allowsBrp: true,
               femaleOnly: false,
+              ...parseCardMeta(c.text, "Stadswonen"),
               url: c.href
             });
           }

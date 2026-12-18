@@ -1,5 +1,6 @@
 import { CheerioCrawler, Configuration } from "crawlee";
 import { resolveDutchLocation } from "../geocoder.js";
+import { parseCardMeta } from "../cardMeta.js";
 
 const TARGET_URLS = [
   { city: "Delft", url: "https://www.roomplaza.com/en/html/web/search/home?city=3" },
@@ -59,6 +60,7 @@ export const roomplazaProvider = {
               type: "room",
               allowsBrp: true,
               femaleOnly: /female only/i.test(text),
+              ...parseCardMeta(`${title} ${text}`, "RoomPlaza"),
               url: href.startsWith("http") ? href : `https://www.roomplaza.com${href}`
             });
           });

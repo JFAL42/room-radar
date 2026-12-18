@@ -1,5 +1,6 @@
 import { CheerioCrawler, Configuration } from "crawlee";
 import { resolveDutchLocation } from "../geocoder.js";
+import { parseCardMeta } from "../cardMeta.js";
 
 const TARGET_URLS = [
   { city: "Rotterdam", type: "room", url: "https://kamernet.nl/huren/kamer-rotterdam" },
@@ -8,6 +9,37 @@ const TARGET_URLS = [
   { city: "Rotterdam", type: "studio", url: "https://kamernet.nl/huren/studio-rotterdam" },
   { city: "Delft", type: "studio", url: "https://kamernet.nl/huren/studio-delft" }
 ];
+
+function parseKamernetJsonMeta(node) {
+  const hint = [
+    node.availabilityText,
+    node.rentalPeriod,
+    node.furnishing,
+    node.furnishedType,
+    node.title,
+    node.description
+  ]
+    .filter(Boolean)
+    .join(" ");
+
+  const meta = parseCardMeta(hint, "Kamernet");
+
+  if (meta.contract === "unknown") {
+    if (node.endDate || node.isTemporary === true || node.availabilityType === 2) {
+      meta.contract = "temporary";
+    } else if (node.isIndefinite === true || node.availabilityType === 1) {
+      meta.contract = "indefinite";
+    }
+  }
+
+  if (meta.furnishing === "unknown") {
+    if (node.furnishingId === 1 || node.isFurnished === true) meta.furnishing = "furnished";
+    else if (node.furnishingId === 2) meta.furnishing = "upholstered";
+    else if (node.furnishingId === 3) meta.furnishing = "shell";
+  }
+
+  return meta;
+}
 
 export const kamernetProvider = {
   name: "Kamernet",
@@ -29,8 +61,7 @@ export const kamernetProvider = {
           const nextDataRaw = $("script#__NEXT_DATA__").html();
           if (nextDataRaw) {
             try {
-              const jsonStr = nextDataRaw;
-              const listingMatches = JSON.parse(jsonStr);
+              const listingMatches = JSON.parse(nextDataRaw);
               const walk = (node) => {
                 if (!node || typeof node !== "object") return;
                 if (Array.isArray(node)) {
@@ -44,7 +75,7 @@ export const kamernetProvider = {
                   const street = node.street || "Kamer";
                   const url = node.url
                     ? (node.url.startsWith("http") ? node.url : `https://kamernet.nl${node.url}`)
-                    : `https://kamernet.nl/huren/kamer-${city.toLowerCase()}/${ lid }`;
+                    : `https://kamernet.nl/huren/kamer-${city.toLowerCase()}/${lid}`;
 
                   if (priceEur >= 200 && priceEur <= 1600 && !seenUrls.has(url)) {
                     seenUrls.add(url);
@@ -63,6 +94,7 @@ export const kamernetProvider = {
                       type: fallbackType,
                       allowsBrp: node.isRegistrationPossible !== false,
                       femaleOnly: node.genderId === 2,
+                      ...parseKamernetJsonMeta(node),
                       url
                     });
                   }
@@ -93,13 +125,13 @@ export const kamernetProvider = {
 
             const sizeMatch = text.match(/(\d{1,3})\s*m²/i);
             const sizeM2 = sizeMatch ? Number(sizeMatch[1]) : null;
-            // Skip whole-building shared floor listings disguised as 120m² rooms if type is room
             const slugParts = href.split("/").filter(Boolean);
             const streetSlug = slugParts[2] || "";
-            const street = streetSlug
-              .replace(/-(kamer|studio|appartement)-\d+$/i, "")
-              .replace(/-/g, " ")
-              .replace(/\b\w/g, (c) => c.toUpperCase()) || "Studentenkamer";
+            const street =
+              streetSlug
+                .replace(/-(kamer|studio|appartement)-\d+$/i, "")
+                .replace(/-/g, " ")
+                .replace(/\b\w/g, (c) => c.toUpperCase()) || "Studentenkamer";
 
             seenUrls.add(fullUrl);
             rawItems.push({
@@ -117,6 +149,7 @@ export const kamernetProvider = {
               type: href.includes("studio-") ? "studio" : fallbackType,
               allowsBrp: !/geen inschrijving|no registration/i.test(text),
               femaleOnly: /alleen vrouwen|female only/i.test(text),
+              ...parseCardMeta(text, "Kamernet"),
               url: fullUrl
             });
           });

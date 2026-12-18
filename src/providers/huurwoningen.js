@@ -1,5 +1,6 @@
 import { CheerioCrawler, Configuration, sleep } from "crawlee";
 import { resolveDutchLocation } from "../geocoder.js";
+import { parseCardMeta } from "../cardMeta.js";
 
 const TARGET_URLS = [
   { city: "Rotterdam", fallbackType: "room", url: "https://www.huurwoningen.nl/kamer/huren/rotterdam/" },
@@ -83,6 +84,7 @@ export const huurwoningenProvider = {
               type,
               allowsBrp: !/geen inschrijving|no registration/i.test(cardText),
               femaleOnly: /alleen vrouwen|female only/i.test(cardText),
+              ...parseCardMeta(`${title} ${cardText}`, "Huurwoningen.nl"),
               url: fullUrl
             });
           });

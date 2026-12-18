@@ -769,34 +769,9 @@
     "lat": 51.89044,
     "postcode": "3073DB"
   },
-  "saturnusstraat|rotterdam": {
-    "lon": 4.7623,
-    "lat": 52.2522,
-    "postcode": null
-  },
-  "aart van der leeuwlaan|rotterdam": {
-    "lon": 6.54114,
-    "lat": 52.98966,
-    "postcode": null
-  },
-  "goeverneurlaan|rotterdam": {
-    "lon": 4.32075,
-    "lat": 52.05822,
-    "postcode": null
-  },
-  "bergermeerstraat|rotterdam": {
-    "lon": 4.406,
-    "lat": 52.05903,
-    "postcode": null
-  },
-  "kadijkselaan|rotterdam": {
-    "lon": 4.78333,
-    "lat": 51.94017,
-    "postcode": null
-  },
-  "zjoekowlaan|rotterdam": {
-    "lon": 4.34673,
-    "lat": 51.98891,
+  "saturnusstraat|delft": {
+    "lon": 4.36311,
+    "lat": 51.99846,
     "postcode": null
   },
   "ermelostraat|delft": {
@@ -804,9 +779,34 @@
     "lat": 52.06304,
     "postcode": null
   },
-  "papengracht|den haag": {
-    "lon": 4.48612,
-    "lat": 52.15911,
+  "dordtselaan|3073gk|rotterdam": {
+    "lon": 4.49415,
+    "lat": 51.89388,
+    "postcode": "3073GK"
+  },
+  "aart van der leeuwlaan|delft": {
+    "lon": 4.35224,
+    "lat": 51.99271,
+    "postcode": null
+  },
+  "goeverneurlaan|delft": {
+    "lon": 4.36311,
+    "lat": 51.99846,
+    "postcode": null
+  },
+  "bergermeerstraat|delft": {
+    "lon": 4.406,
+    "lat": 52.05903,
+    "postcode": null
+  },
+  "zjoekowlaan|delft": {
+    "lon": 4.34673,
+    "lat": 51.98891,
+    "postcode": null
+  },
+  "kadijkselaan|rotterdam": {
+    "lon": 4.78333,
+    "lat": 51.94017,
     "postcode": null
   },
   "slinge|rotterdam": {
@@ -818,5 +818,25 @@
     "lon": 4.3454,
     "lat": 52.00481,
     "postcode": null
+  },
+  "papengracht|den haag": {
+    "lon": 4.48612,
+    "lat": 52.15911,
+    "postcode": null
+  },
+  "weenapad|rotterdam": {
+    "lon": 4.46297,
+    "lat": 51.92308,
+    "postcode": null
+  },
+  "goudse rijweg 459c|rotterdam": {
+    "lon": 4.49294,
+    "lat": 51.92876,
+    "postcode": "3031"
+  },
+  "pleinweg|3083em|rotterdam": {
+    "lon": 4.48261,
+    "lat": 51.89055,
+    "postcode": "3083EM"
   }
 }
