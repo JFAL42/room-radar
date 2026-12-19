@@ -938,5 +938,35 @@
     "lon": 4.379,
     "lat": 52.00475,
     "postcode": null
+  },
+  "parelmoervlinderlaan|rotterdam": {
+    "lon": 4.33781,
+    "lat": 52.02268,
+    "postcode": null
+  },
+  "vlaggemanstraat|rotterdam": {
+    "lon": 4.46797,
+    "lat": 51.93252,
+    "postcode": null
+  },
+  "godijn van dormaalstraat|rotterdam": {
+    "lon": 4.5391,
+    "lat": 51.94566,
+    "postcode": null
+  },
+  "willebrordusstraat|rotterdam": {
+    "lon": 4.47429,
+    "lat": 51.93547,
+    "postcode": null
+  },
+  "populierendreef|rotterdam": {
+    "lon": 4.7689,
+    "lat": 52.00196,
+    "postcode": null
+  },
+  "van musschenbroekstraat|den haag": {
+    "lon": 4.32865,
+    "lat": 52.06317,
+    "postcode": null
   }
 }
