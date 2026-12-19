@@ -923,5 +923,20 @@
     "lon": 4.32642,
     "lat": 52.06826,
     "postcode": null
+  },
+  "parelmoervlinderlaan|delft": {
+    "lon": 4.33781,
+    "lat": 52.02268,
+    "postcode": null
+  },
+  "jordaanstroom|rotterdam": {
+    "lon": 4.5447,
+    "lat": 52.06249,
+    "postcode": null
+  },
+  "prof krausstraat|den haag": {
+    "lon": 4.379,
+    "lat": 52.00475,
+    "postcode": null
   }
 }
