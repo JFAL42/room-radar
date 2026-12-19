@@ -1,5 +1,26 @@
 [
   {
+    "id": "kamernet-studio-den-haag-binckhorstlaan-studio-2421108",
+    "source": "Kamernet",
+    "title": "Binckhorstlaan (Delft)",
+    "street": "Binckhorstlaan",
+    "city": "Delft",
+    "postcode": "",
+    "lat": 51.99846,
+    "lon": 4.36311,
+    "priceEur": 669,
+    "inclusive": true,
+    "sizeM2": 20,
+    "type": "studio",
+    "allowsBrp": true,
+    "femaleOnly": false,
+    "contract": "unknown",
+    "furnishing": "unknown",
+    "url": "https://kamernet.nl/huren/studio-den-haag/binckhorstlaan/studio-2421108",
+    "firstSeenAt": "2026-12-19T00:53:18.048Z",
+    "previousPrice": null
+  },
+  {
     "id": "stadswonen-6b25381fe021fc26009dd4e1-weenapad-43c",
     "source": "Stadswonen",
     "title": "Weenapad 43c (Stadswonen)",

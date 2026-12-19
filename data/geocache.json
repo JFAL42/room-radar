@@ -863,5 +863,25 @@
     "lon": 4.34673,
     "lat": 51.98891,
     "postcode": null
+  },
+  "ermelostraat|den haag": {
+    "lon": 4.2847,
+    "lat": 52.06304,
+    "postcode": null
+  },
+  "windesheimstraat|den haag": {
+    "lon": 4.28111,
+    "lat": 52.04956,
+    "postcode": null
+  },
+  "treubstraat|rotterdam": {
+    "lon": 4.46334,
+    "lat": 51.9333,
+    "postcode": null
+  },
+  "binckhorstlaan|delft": {
+    "lon": 4.36311,
+    "lat": 51.99846,
+    "postcode": null
   }
 }
