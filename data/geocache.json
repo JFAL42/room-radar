@@ -883,5 +883,45 @@
     "lon": 4.36311,
     "lat": 51.99846,
     "postcode": null
+  },
+  "vlaggemanstraat|delft": {
+    "lon": 4.46797,
+    "lat": 51.93252,
+    "postcode": null
+  },
+  "godijn van dormaalstraat|delft": {
+    "lon": 4.5391,
+    "lat": 51.94566,
+    "postcode": null
+  },
+  "willebrordusstraat|delft": {
+    "lon": 5.46264,
+    "lat": 51.42569,
+    "postcode": null
+  },
+  "populierendreef|delft": {
+    "lon": 4.36311,
+    "lat": 51.99846,
+    "postcode": null
+  },
+  "roer|rotterdam": {
+    "lon": 4.56571,
+    "lat": 51.95885,
+    "postcode": null
+  },
+  "hilledijk|rotterdam": {
+    "lon": 4.50686,
+    "lat": 51.90075,
+    "postcode": null
+  },
+  "heymansstraat|rotterdam": {
+    "lon": 4.52021,
+    "lat": 51.87778,
+    "postcode": null
+  },
+  "fijnjekade|den haag": {
+    "lon": 4.32642,
+    "lat": 52.06826,
+    "postcode": null
   }
 }
