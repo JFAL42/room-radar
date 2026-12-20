@@ -998,5 +998,30 @@
     "lon": 4.43156,
     "lat": 51.94103,
     "postcode": null
+  },
+  "ramlehweg|delft": {
+    "lon": 4.5041,
+    "lat": 51.93086,
+    "postcode": null
+  },
+  "jan van zutphenstraat|delft": {
+    "lon": 4.79893,
+    "lat": 52.35007,
+    "postcode": null
+  },
+  "rijnvoorde|rotterdam": {
+    "lon": 4.4919,
+    "lat": 51.87223,
+    "postcode": null
+  },
+  "van malsenstraat|rotterdam": {
+    "lon": 4.51164,
+    "lat": 51.89161,
+    "postcode": null
+  },
+  "van zeggelenlaan|den haag": {
+    "lon": 4.31659,
+    "lat": 52.05552,
+    "postcode": null
   }
 }
