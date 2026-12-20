@@ -1,5 +1,26 @@
 [
   {
+    "id": "kamernet-udio-den-haag-wateringsestraat-studio-2420595",
+    "source": "Kamernet",
+    "title": "Wateringsestraat (Delft)",
+    "street": "Wateringsestraat",
+    "city": "Delft",
+    "postcode": "",
+    "lat": 52.07073,
+    "lon": 4.29719,
+    "priceEur": 1600,
+    "inclusive": true,
+    "sizeM2": 58,
+    "type": "studio",
+    "allowsBrp": true,
+    "femaleOnly": false,
+    "contract": "unknown",
+    "furnishing": "unknown",
+    "url": "https://kamernet.nl/huren/studio-den-haag/wateringsestraat/studio-2420595",
+    "firstSeenAt": "2026-12-20T20:56:11.801Z",
+    "previousPrice": null
+  },
+  {
     "id": "kamernet-huren-kamer-rotterdam-ramlehweg-kamer-2427125",
     "source": "Kamernet",
     "title": "Ramlehweg (Delft)",

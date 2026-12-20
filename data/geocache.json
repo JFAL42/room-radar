@@ -1023,5 +1023,10 @@
     "lon": 4.31659,
     "lat": 52.05552,
     "postcode": null
+  },
+  "wateringsestraat|delft": {
+    "lon": 4.29719,
+    "lat": 52.07073,
+    "postcode": null
   }
 }
