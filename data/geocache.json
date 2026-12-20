@@ -968,5 +968,35 @@
     "lon": 4.32865,
     "lat": 52.06317,
     "postcode": null
+  },
+  "jan van zutphenstraat|rotterdam": {
+    "lon": 4.79893,
+    "lat": 52.35007,
+    "postcode": null
+  },
+  "soesterbergstraat|delft": {
+    "lon": 5.98424,
+    "lat": 50.87504,
+    "postcode": null
+  },
+  "helmersstraat|delft": {
+    "lon": 4.36311,
+    "lat": 51.99846,
+    "postcode": null
+  },
+  "juliana van stolberglaan|delft": {
+    "lon": 4.59681,
+    "lat": 52.3692,
+    "postcode": null
+  },
+  "rederserf|delft": {
+    "lon": 4.28004,
+    "lat": 52.11204,
+    "postcode": null
+  },
+  "zestienhovensekade|rotterdam": {
+    "lon": 4.43156,
+    "lat": 51.94103,
+    "postcode": null
   }
 }
