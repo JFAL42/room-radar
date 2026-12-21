@@ -1058,5 +1058,80 @@
     "lon": 4.28004,
     "lat": 52.11204,
     "postcode": null
+  },
+  "oudraadtweg|delft": {
+    "lon": 4.36999,
+    "lat": 52.01585,
+    "postcode": null
+  },
+  "weena|delft": {
+    "lon": 4.46981,
+    "lat": 51.92304,
+    "postcode": null
+  },
+  "ter heijdestraat|delft": {
+    "lon": 4.29574,
+    "lat": 52.06973,
+    "postcode": null
+  },
+  "kolk|delft": {
+    "lon": 4.35368,
+    "lat": 52.01552,
+    "postcode": null
+  },
+  "bergselaan|delft": {
+    "lon": 4.36311,
+    "lat": 51.99846,
+    "postcode": null
+  },
+  "balistraat|delft": {
+    "lon": 4.3535,
+    "lat": 52.02117,
+    "postcode": null
+  },
+  "lijsterbeslaan|delft": {
+    "lon": 4.36581,
+    "lat": 52.01898,
+    "postcode": null
+  },
+  "prins hendrikstraat|delft": {
+    "lon": 6.66177,
+    "lat": 52.67989,
+    "postcode": null
+  },
+  "dennekruid|rotterdam": {
+    "lon": 4.55633,
+    "lat": 51.95829,
+    "postcode": null
+  },
+  "saturnusstraat|den haag": {
+    "lon": 4.34645,
+    "lat": 52.06647,
+    "postcode": null
+  },
+  "aart van der leeuwlaan|den haag": {
+    "lon": 5.04879,
+    "lat": 52.08416,
+    "postcode": null
+  },
+  "van meekerenstraat 120c|rotterdam": {
+    "lon": 4.49586,
+    "lat": 51.93059,
+    "postcode": "3034"
+  },
+  "kralingse kerklaan|rotterdam": {
+    "lon": 4.54087,
+    "lat": 51.9229,
+    "postcode": null
+  },
+  "rivierstraat|rotterdam": {
+    "lon": 4.4758,
+    "lat": 51.90601,
+    "postcode": null
+  },
+  "brandkraanpad|rotterdam": {
+    "lon": 4.52388,
+    "lat": 51.9095,
+    "postcode": null
   }
 }
