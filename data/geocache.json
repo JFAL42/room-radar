@@ -1028,5 +1028,15 @@
     "lon": 4.29719,
     "lat": 52.07073,
     "postcode": null
+  },
+  "ramlehweg|rotterdam": {
+    "lon": 4.5041,
+    "lat": 51.93086,
+    "postcode": null
+  },
+  "kees van dongenhof|rotterdam": {
+    "lon": 4.4619,
+    "lat": 51.90727,
+    "postcode": null
   }
 }

@@ -1,5 +1,26 @@
 [
   {
+    "id": "stadswonen-6b1a62d44d3a881805c9189d-kees-van-dongen",
+    "source": "Stadswonen",
+    "title": "Kees Van Dongenhof 195a (Stadswonen)",
+    "street": "Kees Van Dongenhof",
+    "city": "Rotterdam",
+    "postcode": "",
+    "priceEur": 517,
+    "inclusive": false,
+    "sizeM2": 24,
+    "type": "room",
+    "allowsBrp": true,
+    "femaleOnly": false,
+    "contract": "campus",
+    "furnishing": "unknown",
+    "url": "https://www.stadswonenrotterdam.nl/nl/aanbod/6b1a62d44d3a881805c9189d-kees-van-dongenhof-195a",
+    "lat": 51.90727,
+    "lon": 4.4619,
+    "firstSeenAt": "2026-12-21T00:05:36.715Z",
+    "previousPrice": null
+  },
+  {
     "id": "kamernet-udio-den-haag-wateringsestraat-studio-2420595",
     "source": "Kamernet",
     "title": "Wateringsestraat (Delft)",
