@@ -1133,5 +1133,50 @@
     "lon": 4.52388,
     "lat": 51.9095,
     "postcode": null
+  },
+  "professor kamerlingh onneslaan|rotterdam": {
+    "lon": 4.78076,
+    "lat": 51.82129,
+    "postcode": null
+  },
+  "oudraadtweg|rotterdam": {
+    "lon": 4.36999,
+    "lat": 52.01585,
+    "postcode": null
+  },
+  "weena|rotterdam": {
+    "lon": 4.46981,
+    "lat": 51.92304,
+    "postcode": null
+  },
+  "kolk|rotterdam": {
+    "lon": 4.48915,
+    "lat": 51.92043,
+    "postcode": null
+  },
+  "bergselaan|rotterdam": {
+    "lon": 4.47001,
+    "lat": 51.93511,
+    "postcode": null
+  },
+  "lijsterbeslaan|rotterdam": {
+    "lon": 4.47559,
+    "lat": 51.96204,
+    "postcode": null
+  },
+  "paul krugerlaan|delft": {
+    "lon": 4.79312,
+    "lat": 51.58105,
+    "postcode": null
+  },
+  "populierendreef|den haag": {
+    "lon": 4.293,
+    "lat": 52.07207,
+    "postcode": null
+  },
+  "witte de withstraat|delft": {
+    "lon": 5.39489,
+    "lat": 52.16542,
+    "postcode": null
   }
 }
