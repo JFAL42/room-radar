@@ -1038,5 +1038,25 @@
     "lon": 4.4619,
     "lat": 51.90727,
     "postcode": null
+  },
+  "soesterbergstraat|den haag": {
+    "lon": 4.27756,
+    "lat": 52.06098,
+    "postcode": null
+  },
+  "helmersstraat|den haag": {
+    "lon": 4.29497,
+    "lat": 52.07821,
+    "postcode": null
+  },
+  "juliana van stolberglaan|den haag": {
+    "lon": 4.3379,
+    "lat": 52.0835,
+    "postcode": null
+  },
+  "rederserf|den haag": {
+    "lon": 4.28004,
+    "lat": 52.11204,
+    "postcode": null
   }
 }
