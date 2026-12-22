@@ -1188,5 +1188,40 @@
     "lon": 4.46187,
     "lat": 51.91348,
     "postcode": null
+  },
+  "spacious flatshare apartment on the frederik van eedenlaan|delft": {
+    "lon": 4.36141,
+    "lat": 51.99111,
+    "postcode": null
+  },
+  "dahliastraat|rotterdam": {
+    "lon": 4.50285,
+    "lat": 51.89451,
+    "postcode": null
+  },
+  "vierambachtsstraat|rotterdam": {
+    "lon": 4.45069,
+    "lat": 51.91659,
+    "postcode": null
+  },
+  "cleyburchstraat|rotterdam": {
+    "lon": 4.45593,
+    "lat": 51.93383,
+    "postcode": null
+  },
+  "flakkeesestraat|rotterdam": {
+    "lon": 4.48435,
+    "lat": 51.88969,
+    "postcode": null
+  },
+  "troelstrakade|delft": {
+    "lon": 5.66677,
+    "lat": 53.03843,
+    "postcode": null
+  },
+  "jan van zutphenstraat|den haag": {
+    "lon": 4.79893,
+    "lat": 52.35007,
+    "postcode": null
   }
 }
