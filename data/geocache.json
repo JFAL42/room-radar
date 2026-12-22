@@ -1178,5 +1178,15 @@
     "lon": 5.39489,
     "lat": 52.16542,
     "postcode": null
+  },
+  "professor kamerlingh onneslaan|delft": {
+    "lon": 4.78076,
+    "lat": 51.82129,
+    "postcode": null
+  },
+  "nieuwe binnenweg|rotterdam": {
+    "lon": 4.46187,
+    "lat": 51.91348,
+    "postcode": null
   }
 }

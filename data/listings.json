@@ -1,5 +1,26 @@
 [
   {
+    "id": "kamernet-dio-rotterdam-nieuwe-binnenweg-studio-2427481",
+    "source": "Kamernet",
+    "title": "Nieuwe Binnenweg (Rotterdam)",
+    "street": "Nieuwe Binnenweg",
+    "city": "Rotterdam",
+    "postcode": "",
+    "lat": 51.91348,
+    "lon": 4.46187,
+    "priceEur": 1400,
+    "inclusive": true,
+    "sizeM2": 70,
+    "type": "studio",
+    "allowsBrp": true,
+    "femaleOnly": false,
+    "contract": "unknown",
+    "furnishing": "unknown",
+    "url": "https://kamernet.nl/huren/studio-rotterdam/nieuwe-binnenweg/studio-2427481",
+    "firstSeenAt": "2026-12-22T02:57:40.061Z",
+    "previousPrice": null
+  },
+  {
     "id": "stadswonen-6b29381bec49c9a828f74ac7-hammerstraat-99",
     "source": "Stadswonen",
     "title": "Hammerstraat 99 (Stadswonen)",
