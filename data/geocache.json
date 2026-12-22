@@ -1223,5 +1223,55 @@
     "lon": 4.79893,
     "lat": 52.35007,
     "postcode": null
+  },
+  "rietvinkstraat|rotterdam": {
+    "lon": 4.48134,
+    "lat": 51.93594,
+    "postcode": null
+  },
+  "rodenrijsestraat|rotterdam": {
+    "lon": 4.47076,
+    "lat": 51.93764,
+    "postcode": null
+  },
+  "aan t verlaat|rotterdam": {
+    "lon": 4.36673,
+    "lat": 52.02122,
+    "postcode": null
+  },
+  "rivierlaan|rotterdam": {
+    "lon": 4.35039,
+    "lat": 51.84415,
+    "postcode": null
+  },
+  "elandstraat|delft": {
+    "lon": 5.27532,
+    "lat": 52.38382,
+    "postcode": null
+  },
+  "caan van necklaan|rotterdam": {
+    "lon": 4.33869,
+    "lat": 52.05928,
+    "postcode": null
+  },
+  "1e lulofsdwarsstraat|rotterdam": {
+    "lon": 4.31295,
+    "lat": 52.06091,
+    "postcode": null
+  },
+  "haarlemmerstraat|den haag": {
+    "lon": 4.293,
+    "lat": 52.07207,
+    "postcode": null
+  },
+  "lijsterbeslaan|den haag": {
+    "lon": 4.293,
+    "lat": 52.07207,
+    "postcode": null
+  },
+  "prins hendrikstraat|den haag": {
+    "lon": 4.29316,
+    "lat": 52.08181,
+    "postcode": null
   }
 }
