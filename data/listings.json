@@ -1,5 +1,26 @@
 [
   {
+    "id": "kamernet--huren-kamer-delft-brasserskade-kamer-2427708",
+    "source": "Kamernet",
+    "title": "Brasserskade (Rotterdam)",
+    "street": "Brasserskade",
+    "city": "Rotterdam",
+    "postcode": "",
+    "lat": 52.02724,
+    "lon": 4.36188,
+    "priceEur": 1250,
+    "inclusive": true,
+    "sizeM2": 16,
+    "type": "room",
+    "allowsBrp": true,
+    "femaleOnly": false,
+    "contract": "unknown",
+    "furnishing": "unknown",
+    "url": "https://kamernet.nl/huren/kamer-delft/brasserskade/kamer-2427708",
+    "firstSeenAt": "2026-12-22T22:11:31.174Z",
+    "previousPrice": null
+  },
+  {
     "id": "stadswonen-6b2a53dfc5064b5e0df9d2b9-zocherstraat-13",
     "source": "Stadswonen",
     "title": "Zocherstraat 139a (Stadswonen)",

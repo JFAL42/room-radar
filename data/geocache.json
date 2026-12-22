@@ -1273,5 +1273,40 @@
     "lon": 4.29316,
     "lat": 52.08181,
     "postcode": null
+  },
+  "brasserskade|rotterdam": {
+    "lon": 4.36188,
+    "lat": 52.02724,
+    "postcode": null
+  },
+  "kolk|den haag": {
+    "lon": 6.66325,
+    "lat": 52.35226,
+    "postcode": null
+  },
+  "caan van necklaan|delft": {
+    "lon": 4.33869,
+    "lat": 52.05928,
+    "postcode": null
+  },
+  "1e lulofsdwarsstraat|delft": {
+    "lon": 4.31295,
+    "lat": 52.06091,
+    "postcode": null
+  },
+  "nieuwe binnenweg|delft": {
+    "lon": 4.46187,
+    "lat": 51.91348,
+    "postcode": null
+  },
+  "s gravendijkwal|delft": {
+    "lon": 4.46433,
+    "lat": 51.91135,
+    "postcode": null
+  },
+  "zestienhovensekade|delft": {
+    "lon": 4.43156,
+    "lat": 51.94103,
+    "postcode": null
   }
 }
