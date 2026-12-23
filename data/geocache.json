@@ -1308,5 +1308,15 @@
     "lon": 4.43156,
     "lat": 51.94103,
     "postcode": null
+  },
+  "mallemolen|delft": {
+    "lon": 4.30941,
+    "lat": 52.08976,
+    "postcode": null
+  },
+  "ter heijdestraat|den haag": {
+    "lon": 4.29574,
+    "lat": 52.06973,
+    "postcode": null
   }
 }

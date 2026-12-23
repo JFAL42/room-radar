@@ -1,5 +1,26 @@
 [
   {
+    "id": "kamernet-huren-kamer-den-haag-mallemolen-kamer-2427753",
+    "source": "Kamernet",
+    "title": "Mallemolen (Delft)",
+    "street": "Mallemolen",
+    "city": "Delft",
+    "postcode": "",
+    "lat": 52.08976,
+    "lon": 4.30941,
+    "priceEur": 395,
+    "inclusive": true,
+    "sizeM2": 11,
+    "type": "room",
+    "allowsBrp": true,
+    "femaleOnly": false,
+    "contract": "unknown",
+    "furnishing": "unknown",
+    "url": "https://kamernet.nl/huren/kamer-den-haag/mallemolen/kamer-2427753",
+    "firstSeenAt": "2026-12-23T02:26:10.309Z",
+    "previousPrice": null
+  },
+  {
     "id": "kamernet--huren-kamer-delft-brasserskade-kamer-2427708",
     "source": "Kamernet",
     "title": "Brasserskade (Rotterdam)",
