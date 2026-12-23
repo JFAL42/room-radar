@@ -1318,5 +1318,65 @@
     "lon": 4.29574,
     "lat": 52.06973,
     "postcode": null
+  },
+  "brasserskade|delft": {
+    "lon": 4.36188,
+    "lat": 52.02724,
+    "postcode": null
+  },
+  "rietvinkstraat|delft": {
+    "lon": 4.77767,
+    "lat": 52.33528,
+    "postcode": null
+  },
+  "rodenrijsestraat|delft": {
+    "lon": 4.47076,
+    "lat": 51.93764,
+    "postcode": null
+  },
+  "aan t verlaat|delft": {
+    "lon": 4.36673,
+    "lat": 52.02122,
+    "postcode": null
+  },
+  "vierambachtsstraat|delft": {
+    "lon": 4.45069,
+    "lat": 51.91659,
+    "postcode": null
+  },
+  "cleyburchstraat|delft": {
+    "lon": 4.45593,
+    "lat": 51.93383,
+    "postcode": null
+  },
+  "tholenstraat|rotterdam": {
+    "lon": 4.46471,
+    "lat": 51.87391,
+    "postcode": null
+  },
+  "moerkerkestraat|rotterdam": {
+    "lon": 4.49124,
+    "lat": 51.89233,
+    "postcode": null
+  },
+  "plantsoen|den haag": {
+    "lon": 4.35423,
+    "lat": 52.0405,
+    "postcode": null
+  },
+  "schipholweg|den haag": {
+    "lon": 4.293,
+    "lat": 52.07207,
+    "postcode": null
+  },
+  "statenweg|rotterdam": {
+    "lon": 4.46054,
+    "lat": 51.92749,
+    "postcode": null
+  },
+  "boomgaardsstraat|rotterdam": {
+    "lon": 4.47688,
+    "lat": 51.91524,
+    "postcode": null
   }
 }
