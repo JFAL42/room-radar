@@ -1413,5 +1413,25 @@
     "lon": 4.47831,
     "lat": 51.91319,
     "postcode": null
+  },
+  "bergpolderstraat|delft": {
+    "lon": 4.46682,
+    "lat": 51.93324,
+    "postcode": null
+  },
+  "molstraat|delft": {
+    "lon": 4.35992,
+    "lat": 52.00977,
+    "postcode": null
+  },
+  "ommedijk|delft": {
+    "lon": 4.52924,
+    "lat": 52.1646,
+    "postcode": null
+  },
+  "paul krugerlaan|den haag": {
+    "lon": 4.28868,
+    "lat": 52.06917,
+    "postcode": null
   }
 }
