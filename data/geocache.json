@@ -1378,5 +1378,40 @@
     "lon": 4.47688,
     "lat": 51.91524,
     "postcode": null
+  },
+  "bergpolderstraat|rotterdam": {
+    "lon": 4.46682,
+    "lat": 51.93324,
+    "postcode": null
+  },
+  "molstraat|rotterdam": {
+    "lon": 4.48655,
+    "lat": 51.91846,
+    "postcode": null
+  },
+  "olmendaal|rotterdam": {
+    "lon": 4.51593,
+    "lat": 51.88652,
+    "postcode": null
+  },
+  "ommedijk|rotterdam": {
+    "lon": 4.52924,
+    "lat": 52.1646,
+    "postcode": null
+  },
+  "troelstrakade|den haag": {
+    "lon": 4.3003,
+    "lat": 52.05708,
+    "postcode": null
+  },
+  "oostzeedijk|rotterdam": {
+    "lon": 4.50497,
+    "lat": 51.92177,
+    "postcode": null
+  },
+  "van brakelstraat|rotterdam": {
+    "lon": 4.47831,
+    "lat": 51.91319,
+    "postcode": null
   }
 }
