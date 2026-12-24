@@ -1438,5 +1438,70 @@
     "lon": 4.44131,
     "lat": 51.91336,
     "postcode": null
+  },
+  "kelloggplaats|delft": {
+    "lon": 4.542,
+    "lat": 51.95936,
+    "postcode": null
+  },
+  "prof evertslaan|delft": {
+    "lon": 4.38055,
+    "lat": 52.00277,
+    "postcode": null
+  },
+  "soestdijksekade|delft": {
+    "lon": 4.36311,
+    "lat": 51.99846,
+    "postcode": null
+  },
+  "slotstraat|delft": {
+    "lon": 3.88683,
+    "lat": 51.40785,
+    "postcode": null
+  },
+  "orchideestraat|delft": {
+    "lon": 5.27861,
+    "lat": 52.38746,
+    "postcode": null
+  },
+  "de genestetlaan|rotterdam": {
+    "lon": 5.36351,
+    "lat": 52.13868,
+    "postcode": null
+  },
+  "gerrit van de lindestraat|rotterdam": {
+    "lon": 4.45082,
+    "lat": 51.9177,
+    "postcode": null
+  },
+  "aan t verlaat|den haag": {
+    "lon": 4.36673,
+    "lat": 52.02122,
+    "postcode": null
+  },
+  "schiedamse vest 10a|rotterdam": {
+    "lon": 4.4803,
+    "lat": 51.91722,
+    "postcode": "3011"
+  },
+  "van meekerenstraat 128a|rotterdam": {
+    "lon": 4.49586,
+    "lat": 51.93059,
+    "postcode": "3034"
+  },
+  "essenburgsingel 27a|rotterdam": {
+    "lon": 4.4594,
+    "lat": 51.9227,
+    "postcode": "3021"
+  },
+  "hofdijk|rotterdam": {
+    "lon": 4.48179,
+    "lat": 51.92778,
+    "postcode": null
+  },
+  "puntegaalstraat|rotterdam": {
+    "lon": 4.46306,
+    "lat": 51.90721,
+    "postcode": null
   }
 }
