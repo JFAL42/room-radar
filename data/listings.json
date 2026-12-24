@@ -1,5 +1,26 @@
 [
   {
+    "id": "kamernet--huren-kamer-rotterdam-blokweg-kamer-2428081",
+    "source": "Kamernet",
+    "title": "Blokweg (Rotterdam)",
+    "street": "Blokweg",
+    "city": "Rotterdam",
+    "postcode": "",
+    "lat": 51.8968,
+    "lon": 4.51321,
+    "priceEur": 900,
+    "inclusive": true,
+    "sizeM2": 60,
+    "type": "room",
+    "allowsBrp": true,
+    "femaleOnly": false,
+    "contract": "unknown",
+    "furnishing": "unknown",
+    "url": "https://kamernet.nl/huren/kamer-rotterdam/blokweg/kamer-2428081",
+    "firstSeenAt": "2026-12-24T20:58:23.263Z",
+    "previousPrice": null
+  },
+  {
     "id": "stadswonen-6b2d162bc5064b5e0df9d326-schiedamse-vest",
     "source": "Stadswonen",
     "title": "Schiedamse Vest 10a 1 (Stadswonen)",

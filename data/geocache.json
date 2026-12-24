@@ -1503,5 +1503,15 @@
     "lon": 4.46306,
     "lat": 51.90721,
     "postcode": null
+  },
+  "blokweg|rotterdam": {
+    "lon": 4.51321,
+    "lat": 51.8968,
+    "postcode": null
+  },
+  "cleyburchstraat|den haag": {
+    "lon": 4.45452,
+    "lat": 51.93329,
+    "postcode": "3039"
   }
 }
