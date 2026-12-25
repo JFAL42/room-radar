@@ -1533,5 +1533,50 @@
     "lon": 4.47379,
     "lat": 51.94365,
     "postcode": null
+  },
+  "van der meydestraat|delft": {
+    "lon": 4.45767,
+    "lat": 51.93085,
+    "postcode": null
+  },
+  "pc boutenslaan|delft": {
+    "lon": 6.5438,
+    "lat": 52.98786,
+    "postcode": null
+  },
+  "karperdaal|delft": {
+    "lon": 4.23595,
+    "lat": 52.04607,
+    "postcode": null
+  },
+  "pletterijstraat|delft": {
+    "lon": 4.32422,
+    "lat": 52.07493,
+    "postcode": null
+  },
+  "vondelstraat|rotterdam": {
+    "lon": 6.58325,
+    "lat": 51.92043,
+    "postcode": null
+  },
+  "krabbendijkestraat|rotterdam": {
+    "lon": 4.46546,
+    "lat": 51.87025,
+    "postcode": null
+  },
+  "floris burgwal|rotterdam": {
+    "lon": 4.57941,
+    "lat": 51.95018,
+    "postcode": null
+  },
+  "brasserskade|den haag": {
+    "lon": 4.37369,
+    "lat": 52.03262,
+    "postcode": null
+  },
+  "parelmoervlinderlaan|den haag": {
+    "lon": 4.33781,
+    "lat": 52.02268,
+    "postcode": null
   }
 }
