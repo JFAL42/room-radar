@@ -1513,5 +1513,25 @@
     "lon": 4.45452,
     "lat": 51.93329,
     "postcode": "3039"
+  },
+  "kelloggplaats|rotterdam": {
+    "lon": 4.542,
+    "lat": 51.95936,
+    "postcode": null
+  },
+  "prof evertslaan|rotterdam": {
+    "lon": 4.38055,
+    "lat": 52.00277,
+    "postcode": null
+  },
+  "slotstraat|rotterdam": {
+    "lon": 4.51378,
+    "lat": 51.92197,
+    "postcode": null
+  },
+  "orchideestraat|rotterdam": {
+    "lon": 4.47379,
+    "lat": 51.94365,
+    "postcode": null
   }
 }
