@@ -1578,5 +1578,25 @@
     "lon": 4.33781,
     "lat": 52.02268,
     "postcode": null
+  },
+  "jordaanstroom|den haag": {
+    "lon": 4.5447,
+    "lat": 52.06249,
+    "postcode": null
+  },
+  "de genestetlaan|delft": {
+    "lon": 5.36351,
+    "lat": 52.13868,
+    "postcode": null
+  },
+  "gerrit van de lindestraat|delft": {
+    "lon": 4.45082,
+    "lat": 51.9177,
+    "postcode": null
+  },
+  "grote visserijstraat|delft": {
+    "lon": 4.44131,
+    "lat": 51.91336,
+    "postcode": null
   }
 }
