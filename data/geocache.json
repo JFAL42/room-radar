@@ -1608,5 +1608,40 @@
     "lon": 6.5438,
     "lat": 52.98786,
     "postcode": null
+  },
+  "hendrik tollensstraat|delft": {
+    "lon": 4.35583,
+    "lat": 51.99638,
+    "postcode": null
+  },
+  "lorentzlaan|delft": {
+    "lon": 4.36311,
+    "lat": 51.99846,
+    "postcode": null
+  },
+  "schonebergerweg|delft": {
+    "lon": 4.45492,
+    "lat": 51.91031,
+    "postcode": null
+  },
+  "oldegaarde|rotterdam": {
+    "lon": 4.4844,
+    "lat": 51.87715,
+    "postcode": null
+  },
+  "ommedijk|den haag": {
+    "lon": 4.52924,
+    "lat": 52.1646,
+    "postcode": null
+  },
+  "laakweg|delft": {
+    "lon": 6.29779,
+    "lat": 52.15783,
+    "postcode": null
+  },
+  "struisenburgdwarsstraat|rotterdam": {
+    "lon": 4.51186,
+    "lat": 51.91972,
+    "postcode": null
   }
 }
