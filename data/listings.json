@@ -1,5 +1,26 @@
 [
   {
+    "id": "kamernet-mer-capelle-aan-den-ijssel-roer-kamer-2428214",
+    "source": "Kamernet",
+    "title": "Roer (Rotterdam)",
+    "street": "Roer",
+    "city": "Rotterdam",
+    "postcode": "",
+    "lat": 51.95885,
+    "lon": 4.56571,
+    "priceEur": 950,
+    "inclusive": true,
+    "sizeM2": 12,
+    "type": "room",
+    "allowsBrp": true,
+    "femaleOnly": false,
+    "contract": "unknown",
+    "furnishing": "unknown",
+    "url": "https://kamernet.nl/huren/kamer-capelle-aan-den-ijssel/roer/kamer-2428214",
+    "firstSeenAt": "2026-12-26T18:34:07.312Z",
+    "previousPrice": null
+  },
+  {
     "id": "stadswonen-6b2f87ed22121c055199a684-struisenburgdwa",
     "source": "Stadswonen",
     "title": "Struisenburgdwarsstraat 141b (Stadswonen)",

@@ -1643,5 +1643,55 @@
     "lon": 4.51186,
     "lat": 51.91972,
     "postcode": null
+  },
+  "hendrik tollensstraat|rotterdam": {
+    "lon": 4.35583,
+    "lat": 51.99638,
+    "postcode": null
+  },
+  "lorentzlaan|rotterdam": {
+    "lon": 6.7071,
+    "lat": 52.37541,
+    "postcode": null
+  },
+  "schonebergerweg|rotterdam": {
+    "lon": 4.45492,
+    "lat": 51.91031,
+    "postcode": null
+  },
+  "karperdaal|den haag": {
+    "lon": 4.23595,
+    "lat": 52.04607,
+    "postcode": null
+  },
+  "pletterijstraat|den haag": {
+    "lon": 4.32422,
+    "lat": 52.07493,
+    "postcode": null
+  },
+  "soestdijksekade|den haag": {
+    "lon": 4.27971,
+    "lat": 52.06187,
+    "postcode": null
+  },
+  "orchideestraat|den haag": {
+    "lon": 4.25207,
+    "lat": 52.07149,
+    "postcode": null
+  },
+  "elandstraat|den haag": {
+    "lon": 4.29706,
+    "lat": 52.08065,
+    "postcode": null
+  },
+  "molstraat|den haag": {
+    "lon": 4.31248,
+    "lat": 52.07393,
+    "postcode": null
+  },
+  "laakweg|rotterdam": {
+    "lon": 6.29779,
+    "lat": 52.15783,
+    "postcode": null
   }
 }
