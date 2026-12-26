@@ -1598,5 +1598,15 @@
     "lon": 4.44131,
     "lat": 51.91336,
     "postcode": null
+  },
+  "van der meydestraat|rotterdam": {
+    "lon": 4.45767,
+    "lat": 51.93085,
+    "postcode": null
+  },
+  "pc boutenslaan|rotterdam": {
+    "lon": 6.5438,
+    "lat": 52.98786,
+    "postcode": null
   }
 }
