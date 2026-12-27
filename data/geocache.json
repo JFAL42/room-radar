@@ -1743,5 +1743,15 @@
     "lon": 4.50197,
     "lat": 51.90646,
     "postcode": null
+  },
+  "noordmolenwerf|rotterdam": {
+    "lon": 4.48175,
+    "lat": 51.92383,
+    "postcode": null
+  },
+  "ohmstraat|den haag": {
+    "lon": 4.27711,
+    "lat": 52.06986,
+    "postcode": null
   }
 }

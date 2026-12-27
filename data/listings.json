@@ -1,5 +1,26 @@
 [
   {
+    "id": "kamernet--huren-kamer-leiden-ohmstraat-kamer-2428430",
+    "source": "Kamernet",
+    "title": "Ohmstraat (Den Haag)",
+    "street": "Ohmstraat",
+    "city": "Den Haag",
+    "postcode": "",
+    "lat": 52.06986,
+    "lon": 4.27711,
+    "priceEur": 875,
+    "inclusive": true,
+    "sizeM2": 17,
+    "type": "room",
+    "allowsBrp": true,
+    "femaleOnly": false,
+    "contract": "unknown",
+    "furnishing": "unknown",
+    "url": "https://kamernet.nl/huren/kamer-leiden/ohmstraat/kamer-2428430",
+    "firstSeenAt": "2026-12-27T23:24:33.844Z",
+    "previousPrice": null
+  },
+  {
     "id": "kamernet-huren-kamer-rotterdam-hooidrift-kamer-2428409",
     "source": "Kamernet",
     "title": "Hooidrift (Delft)",
