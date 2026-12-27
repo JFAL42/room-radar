@@ -1698,5 +1698,35 @@
     "lon": 4.41947,
     "lat": 51.91568,
     "postcode": null
+  },
+  "westlandseweg|rotterdam": {
+    "lon": 4.34926,
+    "lat": 52.00108,
+    "postcode": null
+  },
+  "krekelveen|rotterdam": {
+    "lon": 4.33882,
+    "lat": 51.8308,
+    "postcode": null
+  },
+  "groene hilledijk|rotterdam": {
+    "lon": 4.50652,
+    "lat": 51.88709,
+    "postcode": null
+  },
+  "wg witteveenplein|rotterdam": {
+    "lon": 4.50197,
+    "lat": 51.90646,
+    "postcode": null
+  },
+  "middeldijkerplein|rotterdam": {
+    "lon": 4.50134,
+    "lat": 51.84855,
+    "postcode": null
+  },
+  "calliopestraat|delft": {
+    "lon": 4.31908,
+    "lat": 52.08002,
+    "postcode": null
   }
 }
