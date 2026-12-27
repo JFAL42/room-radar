@@ -1,5 +1,26 @@
 [
   {
+    "id": "kamernet-studio-rotterdam-engelsestraat-studio-2428237",
+    "source": "Kamernet",
+    "title": "Engelsestraat (Rotterdam)",
+    "street": "Engelsestraat",
+    "city": "Rotterdam",
+    "postcode": "",
+    "lat": 51.91568,
+    "lon": 4.41947,
+    "priceEur": 1100,
+    "inclusive": true,
+    "sizeM2": 20,
+    "type": "studio",
+    "allowsBrp": true,
+    "femaleOnly": false,
+    "contract": "unknown",
+    "furnishing": "unknown",
+    "url": "https://kamernet.nl/huren/studio-rotterdam/engelsestraat/studio-2428237",
+    "firstSeenAt": "2026-12-27T07:59:22.965Z",
+    "previousPrice": null
+  },
+  {
     "id": "kamernet-mer-capelle-aan-den-ijssel-roer-kamer-2428214",
     "source": "Kamernet",
     "title": "Roer (Rotterdam)",
