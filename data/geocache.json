@@ -1753,5 +1753,25 @@
     "lon": 4.27711,
     "lat": 52.06986,
     "postcode": null
+  },
+  "oudedijk|delft": {
+    "lon": 4.36311,
+    "lat": 51.99846,
+    "postcode": null
+  },
+  "friedhoffplantsoen|rotterdam": {
+    "lon": 4.38312,
+    "lat": 52.00137,
+    "postcode": null
+  },
+  "laan op zuid|rotterdam": {
+    "lon": 4.50256,
+    "lat": 51.90435,
+    "postcode": null
+  },
+  "kralinger esch|rotterdam": {
+    "lon": 4.52464,
+    "lat": 51.91138,
+    "postcode": null
   }
 }
