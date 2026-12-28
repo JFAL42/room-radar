@@ -1773,5 +1773,75 @@
     "lon": 4.52464,
     "lat": 51.91138,
     "postcode": null
+  },
+  "lombardkade|delft": {
+    "lon": 4.48539,
+    "lat": 51.92474,
+    "postcode": null
+  },
+  "vrijenbanselaan|delft": {
+    "lon": 4.35247,
+    "lat": 52.02086,
+    "postcode": null
+  },
+  "oostmaaslaan|delft": {
+    "lon": 4.51349,
+    "lat": 51.9178,
+    "postcode": null
+  },
+  "dillenburgstraat|delft": {
+    "lon": 4.37997,
+    "lat": 52.00757,
+    "postcode": null
+  },
+  "jacoba van beierenlaan|delft": {
+    "lon": 4.35155,
+    "lat": 52.00282,
+    "postcode": null
+  },
+  "caspar fagelstraat|delft": {
+    "lon": 4.3476,
+    "lat": 52.00876,
+    "postcode": null
+  },
+  "willem de zwijgerlaan|delft": {
+    "lon": 4.66741,
+    "lat": 51.86556,
+    "postcode": null
+  },
+  "rotterdamsedijk|delft": {
+    "lon": 4.40813,
+    "lat": 51.91463,
+    "postcode": null
+  },
+  "bankastraat|rotterdam": {
+    "lon": 5.37461,
+    "lat": 52.13778,
+    "postcode": null
+  },
+  "hendrik tollensstraat|den haag": {
+    "lon": 4.35583,
+    "lat": 51.99638,
+    "postcode": null
+  },
+  "lorentzlaan|den haag": {
+    "lon": 4.293,
+    "lat": 52.07207,
+    "postcode": null
+  },
+  "pc boutenslaan|den haag": {
+    "lon": 4.293,
+    "lat": 52.07207,
+    "postcode": null
+  },
+  "prof evertslaan|den haag": {
+    "lon": 4.38055,
+    "lat": 52.00277,
+    "postcode": null
+  },
+  "pleinweg|rotterdam": {
+    "lon": 4.48132,
+    "lat": 51.89115,
+    "postcode": null
   }
 }
