@@ -1923,5 +1923,45 @@
     "lon": 4.34926,
     "lat": 52.00108,
     "postcode": null
+  },
+  "jan van beaumontstraat|rotterdam": {
+    "lon": 4.71265,
+    "lat": 52.01953,
+    "postcode": null
+  },
+  "mathenesserdijk|rotterdam": {
+    "lon": 4.4408,
+    "lat": 51.91624,
+    "postcode": null
+  },
+  "polakweg|rotterdam": {
+    "lon": 4.33463,
+    "lat": 52.03641,
+    "postcode": null
+  },
+  "willem de zwijgerlaan|den haag": {
+    "lon": 4.27238,
+    "lat": 52.09073,
+    "postcode": null
+  },
+  "professor kamerlingh onneslaan|den haag": {
+    "lon": 4.78076,
+    "lat": 51.82129,
+    "postcode": null
+  },
+  "mina krusemanstraat|rotterdam": {
+    "lon": 5.88892,
+    "lat": 51.94426,
+    "postcode": null
+  },
+  "jasmijnstraat|delft": {
+    "lon": 4.36311,
+    "lat": 51.99846,
+    "postcode": null
+  },
+  "achterharingvliet 18b|rotterdam": {
+    "lon": 4.49681,
+    "lat": 51.91997,
+    "postcode": "3011"
   }
 }
