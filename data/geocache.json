@@ -1843,5 +1843,85 @@
     "lon": 4.48132,
     "lat": 51.89115,
     "postcode": null
+  },
+  "madeliefstraat|rotterdam": {
+    "lon": 4.47812,
+    "lat": 51.88712,
+    "postcode": null
+  },
+  "willem van boelrestraat|rotterdam": {
+    "lon": 4.53502,
+    "lat": 51.9447,
+    "postcode": null
+  },
+  "hippolytusbuurt|rotterdam": {
+    "lon": 4.35723,
+    "lat": 52.01213,
+    "postcode": null
+  },
+  "lombardkade|rotterdam": {
+    "lon": 4.48539,
+    "lat": 51.92474,
+    "postcode": null
+  },
+  "vrijenbanselaan|rotterdam": {
+    "lon": 4.35247,
+    "lat": 52.02086,
+    "postcode": null
+  },
+  "oostmaaslaan|rotterdam": {
+    "lon": 4.51349,
+    "lat": 51.9178,
+    "postcode": null
+  },
+  "dillenburgstraat|rotterdam": {
+    "lon": 4.50861,
+    "lat": 51.9139,
+    "postcode": null
+  },
+  "jacoba van beierenlaan|rotterdam": {
+    "lon": 4.35155,
+    "lat": 52.00282,
+    "postcode": null
+  },
+  "caspar fagelstraat|rotterdam": {
+    "lon": 4.3476,
+    "lat": 52.00876,
+    "postcode": null
+  },
+  "rotterdamsedijk|rotterdam": {
+    "lon": 4.40813,
+    "lat": 51.91463,
+    "postcode": null
+  },
+  "granaathorst|delft": {
+    "lon": 4.35589,
+    "lat": 52.09197,
+    "postcode": null
+  },
+  "frederik hendriklaan|delft": {
+    "lon": 4.74183,
+    "lat": 52.61944,
+    "postcode": null
+  },
+  "schiekade|rotterdam": {
+    "lon": 4.47419,
+    "lat": 51.92782,
+    "postcode": null
+  },
+  "deensestraat|rotterdam": {
+    "lon": 4.4175,
+    "lat": 51.91625,
+    "postcode": null
+  },
+  "kolffpad|den haag": {
+    "lon": 4.47517,
+    "lat": 52.16875,
+    "postcode": null
+  },
+  "westlandseweg|den haag": {
+    "lon": 4.34926,
+    "lat": 52.00108,
+    "postcode": null
   }
 }
