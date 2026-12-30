@@ -1963,5 +1963,30 @@
     "lon": 4.49681,
     "lat": 51.91997,
     "postcode": "3011"
+  },
+  "mathenesserdijk|delft": {
+    "lon": 4.36311,
+    "lat": 51.99846,
+    "postcode": null
+  },
+  "polakweg|delft": {
+    "lon": 4.33463,
+    "lat": 52.03641,
+    "postcode": null
+  },
+  "willem van boelrestraat|delft": {
+    "lon": 4.79384,
+    "lat": 51.61002,
+    "postcode": null
+  },
+  "hippolytusbuurt|delft": {
+    "lon": 4.35723,
+    "lat": 52.01213,
+    "postcode": null
+  },
+  "nicolaas beetsstraat|den haag": {
+    "lon": 4.63332,
+    "lat": 51.89616,
+    "postcode": null
   }
 }

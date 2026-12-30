@@ -1,5 +1,26 @@
 [
   {
+    "id": "kamernet-mer-leiden-nicolaas-beetsstraat-kamer-2428873",
+    "source": "Kamernet",
+    "title": "Nicolaas Beetsstraat (Den Haag)",
+    "street": "Nicolaas Beetsstraat",
+    "city": "Den Haag",
+    "postcode": "",
+    "lat": 51.89616,
+    "lon": 4.63332,
+    "priceEur": 1150,
+    "inclusive": true,
+    "sizeM2": 20,
+    "type": "room",
+    "allowsBrp": true,
+    "femaleOnly": false,
+    "contract": "unknown",
+    "furnishing": "unknown",
+    "url": "https://kamernet.nl/huren/kamer-leiden/nicolaas-beetsstraat/kamer-2428873",
+    "firstSeenAt": "2026-12-30T01:32:59.347Z",
+    "previousPrice": null
+  },
+  {
     "id": "stadswonen-6b33acb022121c055199a6f5-achterharingvli",
     "source": "Stadswonen",
     "title": "Achterharingvliet 18b  4 (Stadswonen)",
