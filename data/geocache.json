@@ -1988,5 +1988,30 @@
     "lon": 4.63332,
     "lat": 51.89616,
     "postcode": null
+  },
+  "kortebrantstraat|delft": {
+    "lon": 4.48615,
+    "lat": 51.92632,
+    "postcode": null
+  },
+  "weteringplein|delft": {
+    "lon": 4.75539,
+    "lat": 52.19787,
+    "postcode": null
+  },
+  "prins bernhardlaan|den haag": {
+    "lon": 5.20766,
+    "lat": 52.13057,
+    "postcode": null
+  },
+  "jacoba van beierenlaan|den haag": {
+    "lon": 4.35155,
+    "lat": 52.00282,
+    "postcode": null
+  },
+  "caspar fagelstraat|den haag": {
+    "lon": 4.3476,
+    "lat": 52.00876,
+    "postcode": null
   }
 }
