@@ -2013,5 +2013,60 @@
     "lon": 4.3476,
     "lat": 52.00876,
     "postcode": null
+  },
+  "herman gorterhof|rotterdam": {
+    "lon": 4.35727,
+    "lat": 51.99338,
+    "postcode": null
+  },
+  "brahmslaan|rotterdam": {
+    "lon": 4.50814,
+    "lat": 51.96167,
+    "postcode": null
+  },
+  "busken huetstraat|rotterdam": {
+    "lon": 4.43688,
+    "lat": 51.9206,
+    "postcode": null
+  },
+  "warmoezierstraat|rotterdam": {
+    "lon": 4.35296,
+    "lat": 52.00881,
+    "postcode": null
+  },
+  "abtswoude|rotterdam": {
+    "lon": 4.35525,
+    "lat": 51.98068,
+    "postcode": null
+  },
+  "kortebrantstraat|rotterdam": {
+    "lon": 4.48615,
+    "lat": 51.92632,
+    "postcode": null
+  },
+  "rapenburg|den haag": {
+    "lon": 4.293,
+    "lat": 52.07207,
+    "postcode": null
+  },
+  "weteringplein|den haag": {
+    "lon": 4.32803,
+    "lat": 52.07515,
+    "postcode": null
+  },
+  "granaathorst|den haag": {
+    "lon": 4.35589,
+    "lat": 52.09197,
+    "postcode": null
+  },
+  "frederik hendriklaan|den haag": {
+    "lon": 4.27663,
+    "lat": 52.0937,
+    "postcode": null
+  },
+  "coolhaven 180d|rotterdam": {
+    "lon": 4.45348,
+    "lat": 51.90773,
+    "postcode": "3024"
   }
 }
