@@ -86,13 +86,13 @@
   {
     "id": "kamernet-er-delft-jacoba-van-beierenlaan-kamer-2429178",
     "source": "Kamernet",
-    "title": "Jacoba Van Beierenlaan (Rotterdam)",
+    "title": "Jacoba Van Beierenlaan (Delft)",
     "street": "Jacoba Van Beierenlaan",
-    "city": "Rotterdam",
+    "city": "Delft",
     "postcode": "",
     "lat": 52.00282,
     "lon": 4.35155,
-    "priceEur": 870,
+    "priceEur": 800,
     "inclusive": true,
     "sizeM2": 12,
     "type": "room",
@@ -102,7 +102,8 @@
     "furnishing": "unknown",
     "url": "https://kamernet.nl/huren/kamer-delft/jacoba-van-beierenlaan/kamer-2429178",
     "firstSeenAt": "2026-12-31T18:05:43.876Z",
-    "previousPrice": null
+    "previousPrice": 870,
+    "priceDroppedAt": "2026-12-31T23:39:45.566Z"
   },
   {
     "id": "kamernet-pelle-aan-den-ijssel-merelhoven-kamer-2428968",

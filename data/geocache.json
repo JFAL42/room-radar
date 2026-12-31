@@ -2153,5 +2153,60 @@
     "lon": 4.49529,
     "lat": 51.93098,
     "postcode": null
+  },
+  "voorstraat|delft": {
+    "lon": 4.35553,
+    "lat": 52.01403,
+    "postcode": null
+  },
+  "van hasseltlaan|delft": {
+    "lon": 4.344,
+    "lat": 51.98856,
+    "postcode": null
+  },
+  "koornmarkt|delft": {
+    "lon": 4.35906,
+    "lat": 52.00928,
+    "postcode": null
+  },
+  "sint jacobstraat|delft": {
+    "lon": 4.7516,
+    "lat": 52.63005,
+    "postcode": null
+  },
+  "de vaert|delft": {
+    "lon": 5.94845,
+    "lat": 51.12562,
+    "postcode": null
+  },
+  "bieslandstraat|delft": {
+    "lon": 4.47321,
+    "lat": 51.93884,
+    "postcode": null
+  },
+  "herman gorterhof|delft": {
+    "lon": 4.35727,
+    "lat": 51.99338,
+    "postcode": null
+  },
+  "brahmslaan|delft": {
+    "lon": 4.33739,
+    "lat": 51.99597,
+    "postcode": null
+  },
+  "busken huetstraat|delft": {
+    "lon": 4.85681,
+    "lat": 52.35866,
+    "postcode": null
+  },
+  "warmoezierstraat|delft": {
+    "lon": 4.35296,
+    "lat": 52.00881,
+    "postcode": null
+  },
+  "abtswoude|delft": {
+    "lon": 4.35525,
+    "lat": 51.98068,
+    "postcode": null
   }
 }
