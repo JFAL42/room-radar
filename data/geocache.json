@@ -2068,5 +2068,25 @@
     "lon": 4.45348,
     "lat": 51.90773,
     "postcode": "3024"
+  },
+  "engelsestraat|delft": {
+    "lon": 4.35915,
+    "lat": 52.00186,
+    "postcode": null
+  },
+  "schiekade|delft": {
+    "lon": 4.37345,
+    "lat": 51.98816,
+    "postcode": null
+  },
+  "deensestraat|delft": {
+    "lon": 6.90769,
+    "lat": 53.33641,
+    "postcode": null
+  },
+  "friedhoffplantsoen|delft": {
+    "lon": 4.38312,
+    "lat": 52.00137,
+    "postcode": null
   }
 }
