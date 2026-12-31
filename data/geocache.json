@@ -2088,5 +2088,45 @@
     "lon": 4.38312,
     "lat": 52.00137,
     "postcode": null
+  },
+  "koornmarkt|rotterdam": {
+    "lon": 6.66606,
+    "lat": 52.35594,
+    "postcode": null
+  },
+  "sint jacobstraat|rotterdam": {
+    "lon": 4.48286,
+    "lat": 51.92354,
+    "postcode": null
+  },
+  "troelstrakade|rotterdam": {
+    "lon": 5.66677,
+    "lat": 53.03843,
+    "postcode": null
+  },
+  "de vaert|rotterdam": {
+    "lon": 5.94845,
+    "lat": 51.12562,
+    "postcode": null
+  },
+  "bieslandstraat|rotterdam": {
+    "lon": 4.47321,
+    "lat": 51.93884,
+    "postcode": null
+  },
+  "vreeswijkstraat|delft": {
+    "lon": 4.98118,
+    "lat": 51.57165,
+    "postcode": null
+  },
+  "leidseweg|den haag": {
+    "lon": 4.293,
+    "lat": 52.07207,
+    "postcode": null
+  },
+  "aelbrechtskade|rotterdam": {
+    "lon": 4.44596,
+    "lat": 51.91475,
+    "postcode": null
   }
 }
