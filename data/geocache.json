@@ -2128,5 +2128,30 @@
     "lon": 4.44596,
     "lat": 51.91475,
     "postcode": null
+  },
+  "merelhoven|rotterdam": {
+    "lon": 4.5816,
+    "lat": 51.93109,
+    "postcode": null
+  },
+  "voorstraat|rotterdam": {
+    "lon": 4.44912,
+    "lat": 51.90931,
+    "postcode": null
+  },
+  "van hasseltlaan|rotterdam": {
+    "lon": 4.344,
+    "lat": 51.98856,
+    "postcode": null
+  },
+  "voorschoterlaan|rotterdam": {
+    "lon": 4.51205,
+    "lat": 51.92304,
+    "postcode": null
+  },
+  "van meekerenstraat|rotterdam": {
+    "lon": 4.49529,
+    "lat": 51.93098,
+    "postcode": null
   }
 }
