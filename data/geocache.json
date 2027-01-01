@@ -2213,5 +2213,30 @@
     "lon": 4.27739,
     "lat": 52.05837,
     "postcode": null
+  },
+  "schuddebeursstraat|rotterdam": {
+    "lon": 4.46717,
+    "lat": 51.87613,
+    "postcode": null
+  },
+  "schans|rotterdam": {
+    "lon": 4.44728,
+    "lat": 51.90788,
+    "postcode": null
+  },
+  "cptielestraat|rotterdam": {
+    "lon": 4.48654,
+    "lat": 51.92249,
+    "postcode": null
+  },
+  "warmoezierstraat|den haag": {
+    "lon": 4.30102,
+    "lat": 52.07392,
+    "postcode": null
+  },
+  "abtswoude|den haag": {
+    "lon": 4.35525,
+    "lat": 51.98068,
+    "postcode": null
   }
 }
