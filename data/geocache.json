@@ -2208,5 +2208,10 @@
     "lon": 4.35525,
     "lat": 51.98068,
     "postcode": null
+  },
+  "vreeswijkstraat|den haag": {
+    "lon": 4.27739,
+    "lat": 52.05837,
+    "postcode": null
   }
 }
