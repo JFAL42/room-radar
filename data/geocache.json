@@ -2238,5 +2238,45 @@
     "lon": 4.35525,
     "lat": 51.98068,
     "postcode": null
+  },
+  "sint sebastiaansbrug|rotterdam": {
+    "lon": 4.36596,
+    "lat": 52.0074,
+    "postcode": null
+  },
+  "van poeljeweg|rotterdam": {
+    "lon": 4.47281,
+    "lat": 51.95285,
+    "postcode": null
+  },
+  "van tuyllstraat|delft": {
+    "lon": 5.43309,
+    "lat": 52.18649,
+    "postcode": null
+  },
+  "koninginnegracht|delft": {
+    "lon": 4.30894,
+    "lat": 52.09329,
+    "postcode": null
+  },
+  "copernicusstraat|delft": {
+    "lon": 5.30638,
+    "lat": 52.35255,
+    "postcode": null
+  },
+  "maredijk|den haag": {
+    "lon": 4.48927,
+    "lat": 52.16739,
+    "postcode": null
+  },
+  "herman gorterhof|den haag": {
+    "lon": 4.35727,
+    "lat": 51.99338,
+    "postcode": null
+  },
+  "brahmslaan|den haag": {
+    "lon": 4.293,
+    "lat": 52.07207,
+    "postcode": null
   }
 }
