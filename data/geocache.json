@@ -2278,5 +2278,50 @@
     "lon": 4.293,
     "lat": 52.07207,
     "postcode": null
+  },
+  "buys ballotsingel|delft": {
+    "lon": 4.41416,
+    "lat": 51.91774,
+    "postcode": null
+  },
+  "westeinde|delft": {
+    "lon": 4.34553,
+    "lat": 52.00663,
+    "postcode": null
+  },
+  "pijlkruidveld|delft": {
+    "lon": 4.4043,
+    "lat": 52.06952,
+    "postcode": null
+  },
+  "nassauplein|delft": {
+    "lon": 4.3792,
+    "lat": 52.0067,
+    "postcode": null
+  },
+  "sint sebastiaansbrug|delft": {
+    "lon": 4.36596,
+    "lat": 52.0074,
+    "postcode": null
+  },
+  "van poeljeweg|delft": {
+    "lon": 4.47281,
+    "lat": 51.95285,
+    "postcode": null
+  },
+  "schans|delft": {
+    "lon": 4.36311,
+    "lat": 51.99846,
+    "postcode": null
+  },
+  "cptielestraat|delft": {
+    "lon": 4.36311,
+    "lat": 51.99846,
+    "postcode": null
+  },
+  "plein 1953|rotterdam": {
+    "lon": 4.46882,
+    "lat": 51.87372,
+    "postcode": null
   }
 }
