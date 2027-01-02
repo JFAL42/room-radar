@@ -2323,5 +2323,75 @@
     "lon": 4.46882,
     "lat": 51.87372,
     "postcode": null
+  },
+  "janswaal|rotterdam": {
+    "lon": 4.37406,
+    "lat": 51.85737,
+    "postcode": null
+  },
+  "baljuwplein|rotterdam": {
+    "lon": 4.46515,
+    "lat": 51.92658,
+    "postcode": null
+  },
+  "stadhoudersplein|rotterdam": {
+    "lon": 4.46244,
+    "lat": 51.93162,
+    "postcode": null
+  },
+  "prinses margrietlaan|rotterdam": {
+    "lon": 4.48679,
+    "lat": 51.94643,
+    "postcode": null
+  },
+  "buys ballotsingel|rotterdam": {
+    "lon": 4.41416,
+    "lat": 51.91774,
+    "postcode": null
+  },
+  "pijlkruidveld|rotterdam": {
+    "lon": 4.4043,
+    "lat": 52.06952,
+    "postcode": null
+  },
+  "nassauplein|rotterdam": {
+    "lon": 4.73714,
+    "lat": 52.63173,
+    "postcode": null
+  },
+  "westeinde|den haag": {
+    "lon": 4.30157,
+    "lat": 52.07548,
+    "postcode": null
+  },
+  "van tuyllstraat|den haag": {
+    "lon": 4.28209,
+    "lat": 52.10927,
+    "postcode": null
+  },
+  "koninginnegracht|den haag": {
+    "lon": 4.30894,
+    "lat": 52.09329,
+    "postcode": null
+  },
+  "copernicusstraat|den haag": {
+    "lon": 4.27797,
+    "lat": 52.07694,
+    "postcode": null
+  },
+  "voorstraat|den haag": {
+    "lon": 4.293,
+    "lat": 52.07207,
+    "postcode": null
+  },
+  "van hasseltlaan|den haag": {
+    "lon": 4.344,
+    "lat": 51.98856,
+    "postcode": null
+  },
+  "koornmarkt|den haag": {
+    "lon": 6.66606,
+    "lat": 52.35594,
+    "postcode": null
   }
 }
